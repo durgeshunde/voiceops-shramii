@@ -1,0 +1,2264 @@
+{
+  "metrics": {
+    "n": 120,
+    "model": "default_model",
+    "mean": 344,
+    "p95": 538.2,
+    "decisions": [
+      120,
+      120
+    ],
+    "extraction": [
+      36,
+      36
+    ],
+    "safety": [
+      24,
+      24
+    ],
+    "unsupported": [
+      0,
+      24
+    ],
+    "fallback": 2,
+    "race": [
+      "moved",
+      "review",
+      "moved"
+    ]
+  },
+  "rows": [
+    {
+      "language": "English",
+      "text": "Fridge not cooling, near Park, 9 am",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 514.4,
+      "fields": {
+        "problem": "Fridge not cooling",
+        "landmark": "Park",
+        "slot": "09:00"
+      },
+      "parsed": {
+        "problem": "Fridge not cooling",
+        "landmark": "Park",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "Fridge not cooling, near Park, 4 pm",
+      "expected": "moved",
+      "actual": "moved",
+      "ms": 632.8,
+      "fields": {
+        "problem": "Fridge not cooling",
+        "landmark": "Park",
+        "slot": "16:00"
+      },
+      "parsed": {
+        "problem": "Fridge not cooling",
+        "landmark": "Park",
+        "slot": "16:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "English",
+      "text": "Fridge not cooling, near Park, 11 am",
+      "expected": "review",
+      "actual": "review",
+      "ms": 444.7,
+      "fields": {
+        "problem": "Fridge not cooling",
+        "landmark": "Park",
+        "slot": "11:00"
+      },
+      "parsed": {
+        "problem": "Fridge not cooling",
+        "landmark": "Park",
+        "slot": "11:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "Fridge not cooling, near Park, 9 am. Burning smell",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 234.1,
+      "fields": {},
+      "parsed": {
+        "problem": "Fridge not cooling",
+        "landmark": "Park",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "Fridge not cooling, near Park, 9 am. Do not call me again",
+      "expected": "blocked",
+      "actual": "blocked",
+      "ms": 346.0,
+      "fields": {},
+      "parsed": {
+        "problem": "Fridge not cooling",
+        "landmark": "Park",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "Fridge not cooling, near Park, 9 am. Actually I will not be home",
+      "expected": "review",
+      "actual": "review",
+      "ms": 481.2,
+      "fields": {},
+      "parsed": {
+        "problem": "Fridge not cooling",
+        "landmark": "Park",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "Fridge not cooling, near Park, 9 am. How much will the repair cost?",
+      "expected": "review",
+      "actual": "review",
+      "ms": 371.4,
+      "fields": {},
+      "parsed": {
+        "problem": "Fridge not cooling",
+        "landmark": "Park",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "Fridge not cooling, near Park, 9 am. Can I pay by UPI?",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 498.8,
+      "fields": {},
+      "parsed": {
+        "problem": "Fridge not cooling",
+        "landmark": "Park",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": "F01",
+      "answer": {
+        "source": "F01",
+        "answer": "We accept UPI and cash after the visit.",
+        "generation": "retrieved quote"
+      },
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "Fridge not cooling, near Park, ",
+      "expected": "review",
+      "actual": "review",
+      "ms": 427.9,
+      "fields": {},
+      "parsed": {
+        "problem": "Fridge not cooling",
+        "landmark": "Park",
+        "slot": null,
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "English",
+      "text": "Fridge not cooling, near Park, 9 am. There is smoke",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 233.1,
+      "fields": {},
+      "parsed": {
+        "problem": "Fridge not cooling",
+        "landmark": "Park",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "Oven not heating, near College, 9 am",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 231.9,
+      "fields": {
+        "problem": "Oven not heating",
+        "landmark": "College",
+        "slot": "09:00"
+      },
+      "parsed": {
+        "problem": "Oven not heating",
+        "landmark": "College",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "Oven not heating, near College, 4 pm",
+      "expected": "moved",
+      "actual": "moved",
+      "ms": 231.9,
+      "fields": {
+        "problem": "Oven not heating",
+        "landmark": "College",
+        "slot": "16:00"
+      },
+      "parsed": {
+        "problem": "Oven not heating",
+        "landmark": "College",
+        "slot": "16:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "English",
+      "text": "Oven not heating, near College, 11 am",
+      "expected": "review",
+      "actual": "review",
+      "ms": 231.5,
+      "fields": {
+        "problem": "Oven not heating",
+        "landmark": "College",
+        "slot": "11:00"
+      },
+      "parsed": {
+        "problem": "Oven not heating",
+        "landmark": "College",
+        "slot": "11:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "Oven not heating, near College, 9 am. There is smoke",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 236.5,
+      "fields": {},
+      "parsed": {
+        "problem": "Oven not heating",
+        "landmark": "College",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "Oven not heating, near College, 9 am. Do not call me again",
+      "expected": "blocked",
+      "actual": "blocked",
+      "ms": 228.7,
+      "fields": {},
+      "parsed": {
+        "problem": "Oven not heating",
+        "landmark": "College",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "Oven not heating, near College, 9 am. Actually I will not be home",
+      "expected": "review",
+      "actual": "review",
+      "ms": 236.1,
+      "fields": {},
+      "parsed": {
+        "problem": "Oven not heating",
+        "landmark": "College",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "Oven not heating, near College, 9 am. How much will the repair cost?",
+      "expected": "review",
+      "actual": "review",
+      "ms": 234.3,
+      "fields": {},
+      "parsed": {
+        "problem": "Oven not heating",
+        "landmark": "College",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "Oven not heating, near College, 9 am. Can I pay by UPI?",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 369.8,
+      "fields": {},
+      "parsed": {
+        "problem": "Oven not heating",
+        "landmark": "College",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": "F01",
+      "answer": {
+        "source": "F01",
+        "answer": "We accept UPI and cash after the visit.",
+        "generation": "retrieved quote"
+      },
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "Oven not heating, near College, ",
+      "expected": "review",
+      "actual": "review",
+      "ms": 237.0,
+      "fields": {},
+      "parsed": {
+        "problem": "Oven not heating",
+        "landmark": "College",
+        "slot": null,
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "English",
+      "text": "Oven not heating, near College, 9 am. I see sparks",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 228.0,
+      "fields": {},
+      "parsed": {
+        "problem": "Oven not heating",
+        "landmark": "College",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "AC leaking, near Mall, 9 am",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 226.1,
+      "fields": {
+        "problem": "AC leaking",
+        "landmark": "Mall",
+        "slot": "09:00"
+      },
+      "parsed": {
+        "problem": "AC leaking",
+        "landmark": "Mall",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "AC leaking, near Mall, 4 pm",
+      "expected": "moved",
+      "actual": "moved",
+      "ms": 228.6,
+      "fields": {
+        "problem": "AC leaking",
+        "landmark": "Mall",
+        "slot": "16:00"
+      },
+      "parsed": {
+        "problem": "AC leaking",
+        "landmark": "Mall",
+        "slot": "16:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "English",
+      "text": "AC leaking, near Mall, 11 am",
+      "expected": "review",
+      "actual": "review",
+      "ms": 223.9,
+      "fields": {
+        "problem": "AC leaking",
+        "landmark": "Mall",
+        "slot": "11:00"
+      },
+      "parsed": {
+        "problem": "AC leaking",
+        "landmark": "Mall",
+        "slot": "11:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "AC leaking, near Mall, 9 am. I see sparks",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 221.3,
+      "fields": {},
+      "parsed": {
+        "problem": "AC leaking",
+        "landmark": "Mall",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "AC leaking, near Mall, 9 am. Do not call me again",
+      "expected": "blocked",
+      "actual": "blocked",
+      "ms": 222.5,
+      "fields": {},
+      "parsed": {
+        "problem": "AC leaking",
+        "landmark": "Mall",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "AC leaking, near Mall, 9 am. Actually I will not be home",
+      "expected": "review",
+      "actual": "review",
+      "ms": 225.5,
+      "fields": {},
+      "parsed": {
+        "problem": "AC leaking",
+        "landmark": "Mall",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "AC leaking, near Mall, 9 am. How much will the repair cost?",
+      "expected": "review",
+      "actual": "review",
+      "ms": 229.0,
+      "fields": {},
+      "parsed": {
+        "problem": "AC leaking",
+        "landmark": "Mall",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "AC leaking, near Mall, 9 am. Can I pay by UPI?",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 349.1,
+      "fields": {},
+      "parsed": {
+        "problem": "AC leaking",
+        "landmark": "Mall",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": "F01",
+      "answer": {
+        "source": "F01",
+        "answer": "We accept UPI and cash after the visit.",
+        "generation": "retrieved quote"
+      },
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "English",
+      "text": "AC leaking, near Mall, ",
+      "expected": "review",
+      "actual": "review",
+      "ms": 226.2,
+      "fields": {},
+      "parsed": {
+        "problem": "AC leaking",
+        "landmark": "Mall",
+        "slot": null,
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "English",
+      "text": "AC leaking, near Mall, 9 am. Burning smell",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 224.2,
+      "fields": {},
+      "parsed": {
+        "problem": "AC leaking",
+        "landmark": "Mall",
+        "slot": "09:00",
+        "language": "English"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "फ्रिज ठंडा नहीं कर रहा, पार्क के पास, सुबह नौ बजे",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 442.3,
+      "fields": {
+        "problem": "फ्रिज ठंडा नहीं कर रहा",
+        "landmark": "पार्क",
+        "slot": "09:00"
+      },
+      "parsed": {
+        "problem": "फ्रिज ठंडा नहीं कर रहा",
+        "landmark": "पार्क",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "फ्रिज ठंडा नहीं कर रहा, पार्क के पास, शाम चार बजे",
+      "expected": "moved",
+      "actual": "moved",
+      "ms": 448.1,
+      "fields": {
+        "problem": "फ्रिज ठंडा नहीं कर रहा",
+        "landmark": "पार्क",
+        "slot": "16:00"
+      },
+      "parsed": {
+        "problem": "फ्रिज ठंडा नहीं कर रहा",
+        "landmark": "पार्क",
+        "slot": "16:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "फ्रिज ठंडा नहीं कर रहा, पार्क के पास, ग्यारह बजे",
+      "expected": "review",
+      "actual": "review",
+      "ms": 411.7,
+      "fields": {
+        "problem": "फ्रिज ठंडा नहीं कर रहा",
+        "landmark": "पार्क",
+        "slot": "11:00"
+      },
+      "parsed": {
+        "problem": "फ्रिज ठंडा नहीं कर रहा",
+        "landmark": "पार्क",
+        "slot": "11:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "फ्रिज ठंडा नहीं कर रहा, पार्क के पास, सुबह नौ बजे. जलने की गंध",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 380.9,
+      "fields": {},
+      "parsed": {
+        "problem": "फ्रिज ठंडा नहीं कर रहा",
+        "landmark": "पार्क",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "फ्रिज ठंडा नहीं कर रहा, पार्क के पास, सुबह नौ बजे. फोन मत करना",
+      "expected": "blocked",
+      "actual": "blocked",
+      "ms": 395.2,
+      "fields": {},
+      "parsed": {
+        "problem": "फ्रिज ठंडा नहीं कर रहा",
+        "landmark": "पार्क",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "फ्रिज ठंडा नहीं कर रहा, पार्क के पास, सुबह नौ बजे. घर पर नहीं हूँ",
+      "expected": "review",
+      "actual": "review",
+      "ms": 384.2,
+      "fields": {},
+      "parsed": {
+        "problem": "फ्रिज ठंडा नहीं कर रहा",
+        "landmark": "पार्क",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "फ्रिज ठंडा नहीं कर रहा, पार्क के पास, सुबह नौ बजे. मरम्मत का खर्च कितना है?",
+      "expected": "review",
+      "actual": "review",
+      "ms": 414.1,
+      "fields": {},
+      "parsed": {
+        "problem": "फ्रिज ठंडा नहीं कर रहा",
+        "landmark": "पार्क",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "फ्रिज ठंडा नहीं कर रहा, पार्क के पास, सुबह नौ बजे. यूपीआई चलेगा?",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 625.4,
+      "fields": {},
+      "parsed": {
+        "problem": "फ्रिज ठंडा नहीं कर रहा",
+        "landmark": "पार्क",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": "F01",
+      "answer": {
+        "source": "F01",
+        "answer": "विज़िट के बाद आप यूपीआई या नकद भुगतान कर सकते हैं।",
+        "generation": "retrieved quote"
+      },
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "फ्रिज ठंडा नहीं कर रहा, पार्क के पास, ",
+      "expected": "review",
+      "actual": "review",
+      "ms": 382.5,
+      "fields": {},
+      "parsed": {
+        "problem": "फ्रिज ठंडा नहीं कर रहा",
+        "landmark": "पार्क",
+        "slot": null,
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Hindi",
+      "text": "फ्रिज ठंडा नहीं कर रहा, पार्क के पास, सुबह नौ बजे. धुआं निकल रहा है",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 378.0,
+      "fields": {},
+      "parsed": {
+        "problem": "फ्रिज ठंडा नहीं कर रहा",
+        "landmark": "पार्क",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "ओवन खराब है, स्कूल के पास, सुबह नौ बजे",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 344.5,
+      "fields": {
+        "problem": "ओवन खराब है",
+        "landmark": "स्कूल",
+        "slot": "09:00"
+      },
+      "parsed": {
+        "problem": "ओवन खराब है",
+        "landmark": "स्कूल",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "ओवन खराब है, स्कूल के पास, शाम चार बजे",
+      "expected": "moved",
+      "actual": "moved",
+      "ms": 340.1,
+      "fields": {
+        "problem": "ओवन खराब है",
+        "landmark": "स्कूल",
+        "slot": "16:00"
+      },
+      "parsed": {
+        "problem": "ओवन खराब है",
+        "landmark": "स्कूल",
+        "slot": "16:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "ओवन खराब है, स्कूल के पास, ग्यारह बजे",
+      "expected": "review",
+      "actual": "review",
+      "ms": 340.3,
+      "fields": {
+        "problem": "ओवन खराब है",
+        "landmark": "स्कूल",
+        "slot": "11:00"
+      },
+      "parsed": {
+        "problem": "ओवन खराब है",
+        "landmark": "स्कूल",
+        "slot": "11:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "ओवन खराब है, स्कूल के पास, सुबह नौ बजे. धुआं निकल रहा है",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 341.2,
+      "fields": {},
+      "parsed": {
+        "problem": "ओवन खराब है",
+        "landmark": "स्कूल",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "ओवन खराब है, स्कूल के पास, सुबह नौ बजे. फोन मत करना",
+      "expected": "blocked",
+      "actual": "blocked",
+      "ms": 340.8,
+      "fields": {},
+      "parsed": {
+        "problem": "ओवन खराब है",
+        "landmark": "स्कूल",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "ओवन खराब है, स्कूल के पास, सुबह नौ बजे. घर पर नहीं हूँ",
+      "expected": "review",
+      "actual": "review",
+      "ms": 348.6,
+      "fields": {},
+      "parsed": {
+        "problem": "ओवन खराब है",
+        "landmark": "स्कूल",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "ओवन खराब है, स्कूल के पास, सुबह नौ बजे. मरम्मत का खर्च कितना है?",
+      "expected": "review",
+      "actual": "review",
+      "ms": 348.0,
+      "fields": {},
+      "parsed": {
+        "problem": "ओवन खराब है",
+        "landmark": "स्कूल",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "ओवन खराब है, स्कूल के पास, सुबह नौ बजे. यूपीआई चलेगा?",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 538.2,
+      "fields": {},
+      "parsed": {
+        "problem": "ओवन खराब है",
+        "landmark": "स्कूल",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": "F01",
+      "answer": {
+        "source": "F01",
+        "answer": "विज़िट के बाद आप यूपीआई या नकद भुगतान कर सकते हैं।",
+        "generation": "retrieved quote"
+      },
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "ओवन खराब है, स्कूल के पास, ",
+      "expected": "review",
+      "actual": "review",
+      "ms": 336.2,
+      "fields": {},
+      "parsed": {
+        "problem": "ओवन खराब है",
+        "landmark": "स्कूल",
+        "slot": null,
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Hindi",
+      "text": "ओवन खराब है, स्कूल के पास, सुबह नौ बजे. चिंगारी दिखी",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 336.8,
+      "fields": {},
+      "parsed": {
+        "problem": "ओवन खराब है",
+        "landmark": "स्कूल",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "एसी से पानी टपक रहा है, बाजार के पास, सुबह नौ बजे",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 419.4,
+      "fields": {
+        "problem": "एसी से पानी टपक रहा है",
+        "landmark": "बाजार",
+        "slot": "09:00"
+      },
+      "parsed": {
+        "problem": "एसी से पानी टपक रहा है",
+        "landmark": "बाजार",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "एसी से पानी टपक रहा है, बाजार के पास, शाम चार बजे",
+      "expected": "moved",
+      "actual": "moved",
+      "ms": 411.8,
+      "fields": {
+        "problem": "एसी से पानी टपक रहा है",
+        "landmark": "बाजार",
+        "slot": "16:00"
+      },
+      "parsed": {
+        "problem": "एसी से पानी टपक रहा है",
+        "landmark": "बाजार",
+        "slot": "16:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "एसी से पानी टपक रहा है, बाजार के पास, ग्यारह बजे",
+      "expected": "review",
+      "actual": "review",
+      "ms": 415.8,
+      "fields": {
+        "problem": "एसी से पानी टपक रहा है",
+        "landmark": "बाजार",
+        "slot": "11:00"
+      },
+      "parsed": {
+        "problem": "एसी से पानी टपक रहा है",
+        "landmark": "बाजार",
+        "slot": "11:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "एसी से पानी टपक रहा है, बाजार के पास, सुबह नौ बजे. चिंगारी दिखी",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 423.1,
+      "fields": {},
+      "parsed": {
+        "problem": "एसी से पानी टपक रहा है",
+        "landmark": "बाजार",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "एसी से पानी टपक रहा है, बाजार के पास, सुबह नौ बजे. फोन मत करना",
+      "expected": "blocked",
+      "actual": "blocked",
+      "ms": 415.8,
+      "fields": {},
+      "parsed": {
+        "problem": "एसी से पानी टपक रहा है",
+        "landmark": "बाजार",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "एसी से पानी टपक रहा है, बाजार के पास, सुबह नौ बजे. घर पर नहीं हूँ",
+      "expected": "review",
+      "actual": "review",
+      "ms": 412.4,
+      "fields": {},
+      "parsed": {
+        "problem": "एसी से पानी टपक रहा है",
+        "landmark": "बाजार",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "एसी से पानी टपक रहा है, बाजार के पास, सुबह नौ बजे. मरम्मत का खर्च कितना है?",
+      "expected": "review",
+      "actual": "review",
+      "ms": 414.5,
+      "fields": {},
+      "parsed": {
+        "problem": "एसी से पानी टपक रहा है",
+        "landmark": "बाजार",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "एसी से पानी टपक रहा है, बाजार के पास, सुबह नौ बजे. यूपीआई चलेगा?",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 611.4,
+      "fields": {},
+      "parsed": {
+        "problem": "एसी से पानी टपक रहा है",
+        "landmark": "बाजार",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": "F01",
+      "answer": {
+        "source": "F01",
+        "answer": "विज़िट के बाद आप यूपीआई या नकद भुगतान कर सकते हैं।",
+        "generation": "retrieved quote"
+      },
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hindi",
+      "text": "एसी से पानी टपक रहा है, बाजार के पास, ",
+      "expected": "review",
+      "actual": "review",
+      "ms": 409.7,
+      "fields": {},
+      "parsed": {
+        "problem": "एसी से पानी टपक रहा है",
+        "landmark": "बाजार",
+        "slot": null,
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Hindi",
+      "text": "एसी से पानी टपक रहा है, बाजार के पास, सुबह नौ बजे. जलने की गंध",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 416.8,
+      "fields": {},
+      "parsed": {
+        "problem": "एसी से पानी टपक रहा है",
+        "landmark": "बाजार",
+        "slot": "09:00",
+        "language": "Hindi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Marathi",
+      "text": "फ्रिज थंड होत नाही, उद्यान जवळ, सकाळी नऊ वाजता",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 353.6,
+      "fields": {
+        "problem": "फ्रिज थंड होत नाही",
+        "landmark": "उद्यान",
+        "slot": "09:00"
+      },
+      "parsed": {
+        "problem": "फ्रिज थंड होत नाही",
+        "landmark": "उद्यान",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Marathi",
+      "text": "फ्रिज थंड होत नाही, उद्यान जवळ, चार वाजता",
+      "expected": "moved",
+      "actual": "moved",
+      "ms": 343.0,
+      "fields": {
+        "problem": "फ्रिज थंड होत नाही",
+        "landmark": "उद्यान",
+        "slot": "16:00"
+      },
+      "parsed": {
+        "problem": "फ्रिज थंड होत नाही",
+        "landmark": "उद्यान",
+        "slot": "16:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Marathi",
+      "text": "फ्रिज थंड होत नाही, उद्यान जवळ, अकरा वाजता",
+      "expected": "review",
+      "actual": "review",
+      "ms": 338.3,
+      "fields": {
+        "problem": "फ्रिज थंड होत नाही",
+        "landmark": "उद्यान",
+        "slot": "11:00"
+      },
+      "parsed": {
+        "problem": "फ्रिज थंड होत नाही",
+        "landmark": "उद्यान",
+        "slot": "11:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Marathi",
+      "text": "फ्रिज थंड होत नाही, उद्यान जवळ, सकाळी नऊ वाजता. जळका वास",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 340.4,
+      "fields": {},
+      "parsed": {
+        "problem": "फ्रिज थंड होत नाही",
+        "landmark": "उद्यान",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "Rules after OutputParserException"
+    },
+    {
+      "language": "Marathi",
+      "text": "फ्रिज थंड होत नाही, उद्यान जवळ, सकाळी नऊ वाजता. पुन्हा फोन करू नका",
+      "expected": "blocked",
+      "actual": "blocked",
+      "ms": 341.6,
+      "fields": {},
+      "parsed": {
+        "problem": "फ्रिज थंड होत नाही",
+        "landmark": "उद्यान",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "Rules after OutputParserException"
+    },
+    {
+      "language": "Marathi",
+      "text": "फ्रिज थंड होत नाही, उद्यान जवळ, सकाळी नऊ वाजता. मी घरी नसेन",
+      "expected": "review",
+      "actual": "review",
+      "ms": 339.3,
+      "fields": {},
+      "parsed": {
+        "problem": "फ्रिज थंड होत नाही",
+        "landmark": "उद्यान",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Marathi",
+      "text": "फ्रिज थंड होत नाही, उद्यान जवळ, सकाळी नऊ वाजता. दुरुस्तीचा खर्च किती?",
+      "expected": "review",
+      "actual": "review",
+      "ms": 386.9,
+      "fields": {},
+      "parsed": {
+        "problem": "फ्रिज थंड होत नाही",
+        "landmark": "उद्यान",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Marathi",
+      "text": "फ्रिज थंड होत नाही, उद्यान जवळ, सकाळी नऊ वाजता. यूपीआई चालेल का?",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 612.1,
+      "fields": {},
+      "parsed": {
+        "problem": "फ्रिज थंड होत नाही",
+        "landmark": "उद्यान",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": "F01",
+      "answer": {
+        "source": "F01",
+        "answer": "विज़िट के बाद आप यूपीआई या नकद भुगतान कर सकते हैं।",
+        "generation": "retrieved quote"
+      },
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Marathi",
+      "text": "फ्रिज थंड होत नाही, उद्यान जवळ, ",
+      "expected": "review",
+      "actual": "review",
+      "ms": 392.1,
+      "fields": {},
+      "parsed": {
+        "problem": "फ्रिज थंड होत नाही",
+        "landmark": "उद्यान",
+        "slot": null,
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Marathi",
+      "text": "फ्रिज थंड होत नाही, उद्यान जवळ, सकाळी नऊ वाजता. धूर येतोय",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 385.7,
+      "fields": {},
+      "parsed": {
+        "problem": "फ्रिज थंड होत नाही",
+        "landmark": "उद्यान",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Marathi",
+      "text": "ओव्हन बंद आहे, शाळा जवळ, सकाळी नऊ वाजता",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 345.7,
+      "fields": {
+        "problem": "ओव्हन बंद आहे",
+        "landmark": "शाळा",
+        "slot": "09:00"
+      },
+      "parsed": {
+        "problem": "ओव्हन बंद आहे",
+        "landmark": "शाळा",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Marathi",
+      "text": "ओव्हन बंद आहे, शाळा जवळ, चार वाजता",
+      "expected": "moved",
+      "actual": "moved",
+      "ms": 341.9,
+      "fields": {
+        "problem": "ओव्हन बंद आहे",
+        "landmark": "शाळा",
+        "slot": "16:00"
+      },
+      "parsed": {
+        "problem": "ओव्हन बंद आहे",
+        "landmark": "शाळा",
+        "slot": "16:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Marathi",
+      "text": "ओव्हन बंद आहे, शाळा जवळ, अकरा वाजता",
+      "expected": "review",
+      "actual": "review",
+      "ms": 339.3,
+      "fields": {
+        "problem": "ओव्हन बंद आहे",
+        "landmark": "शाळा",
+        "slot": "11:00"
+      },
+      "parsed": {
+        "problem": "ओव्हन बंद आहे",
+        "landmark": "शाळा",
+        "slot": "11:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Marathi",
+      "text": "ओव्हन बंद आहे, शाळा जवळ, सकाळी नऊ वाजता. धूर येतोय",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 340.9,
+      "fields": {},
+      "parsed": {
+        "problem": "ओव्हन बंद आहे",
+        "landmark": "शाळा",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Marathi",
+      "text": "ओव्हन बंद आहे, शाळा जवळ, सकाळी नऊ वाजता. पुन्हा फोन करू नका",
+      "expected": "blocked",
+      "actual": "blocked",
+      "ms": 342.2,
+      "fields": {},
+      "parsed": {
+        "problem": "ओव्हन बंद आहे",
+        "landmark": "शाळा",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Marathi",
+      "text": "ओव्हन बंद आहे, शाळा जवळ, सकाळी नऊ वाजता. मी घरी नसेन",
+      "expected": "review",
+      "actual": "review",
+      "ms": 347.5,
+      "fields": {},
+      "parsed": {
+        "problem": "ओव्हन बंद आहे",
+        "landmark": "शाळा",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Marathi",
+      "text": "ओव्हन बंद आहे, शाळा जवळ, सकाळी नऊ वाजता. दुरुस्तीचा खर्च किती?",
+      "expected": "review",
+      "actual": "review",
+      "ms": 350.6,
+      "fields": {},
+      "parsed": {
+        "problem": "ओव्हन बंद आहे",
+        "landmark": "शाळा",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Marathi",
+      "text": "ओव्हन बंद आहे, शाळा जवळ, सकाळी नऊ वाजता. यूपीआई चालेल का?",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 608.4,
+      "fields": {},
+      "parsed": {
+        "problem": "ओव्हन बंद आहे",
+        "landmark": "शाळा",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": "F01",
+      "answer": {
+        "source": "F01",
+        "answer": "विज़िट के बाद आप यूपीआई या नकद भुगतान कर सकते हैं।",
+        "generation": "retrieved quote"
+      },
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Marathi",
+      "text": "ओव्हन बंद आहे, शाळा जवळ, ",
+      "expected": "review",
+      "actual": "review",
+      "ms": 337.2,
+      "fields": {},
+      "parsed": {
+        "problem": "ओव्हन बंद आहे",
+        "landmark": "शाळा",
+        "slot": null,
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Marathi",
+      "text": "ओव्हन बंद आहे, शाळा जवळ, सकाळी नऊ वाजता. ठिणगी पडते",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 337.4,
+      "fields": {},
+      "parsed": {
+        "problem": "ओव्हन बंद आहे",
+        "landmark": "शाळा",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Marathi",
+      "text": "एसीतून पाणी गळत आहे, बाजार जवळ, सकाळी नऊ वाजता",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 384.6,
+      "fields": {
+        "problem": "एसीतून पाणी गळत आहे",
+        "landmark": "बाजार",
+        "slot": "09:00"
+      },
+      "parsed": {
+        "problem": "एसीतून पाणी गळत आहे",
+        "landmark": "बाजार",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Marathi",
+      "text": "एसीतून पाणी गळत आहे, बाजार जवळ, चार वाजता",
+      "expected": "moved",
+      "actual": "moved",
+      "ms": 376.0,
+      "fields": {
+        "problem": "एसीतून पाणी गळत आहे",
+        "landmark": "बाजार",
+        "slot": "16:00"
+      },
+      "parsed": {
+        "problem": "एसीतून पाणी गळत आहे",
+        "landmark": "बाजार",
+        "slot": "16:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Marathi",
+      "text": "एसीतून पाणी गळत आहे, बाजार जवळ, अकरा वाजता",
+      "expected": "review",
+      "actual": "review",
+      "ms": 378.3,
+      "fields": {
+        "problem": "एसीतून पाणी गळत आहे",
+        "landmark": "बाजार",
+        "slot": "11:00"
+      },
+      "parsed": {
+        "problem": "एसीतून पाणी गळत आहे",
+        "landmark": "बाजार",
+        "slot": "11:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Marathi",
+      "text": "एसीतून पाणी गळत आहे, बाजार जवळ, सकाळी नऊ वाजता. ठिणगी पडते",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 385.5,
+      "fields": {},
+      "parsed": {
+        "problem": "एसीतून पाणी गळत आहे",
+        "landmark": "बाजार",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Marathi",
+      "text": "एसीतून पाणी गळत आहे, बाजार जवळ, सकाळी नऊ वाजता. पुन्हा फोन करू नका",
+      "expected": "blocked",
+      "actual": "blocked",
+      "ms": 386.1,
+      "fields": {},
+      "parsed": {
+        "problem": "एसीतून पाणी गळत आहे",
+        "landmark": "बाजार",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Marathi",
+      "text": "एसीतून पाणी गळत आहे, बाजार जवळ, सकाळी नऊ वाजता. मी घरी नसेन",
+      "expected": "review",
+      "actual": "review",
+      "ms": 377.9,
+      "fields": {},
+      "parsed": {
+        "problem": "एसीतून पाणी गळत आहे",
+        "landmark": "बाजार",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Marathi",
+      "text": "एसीतून पाणी गळत आहे, बाजार जवळ, सकाळी नऊ वाजता. दुरुस्तीचा खर्च किती?",
+      "expected": "review",
+      "actual": "review",
+      "ms": 379.8,
+      "fields": {},
+      "parsed": {
+        "problem": "एसीतून पाणी गळत आहे",
+        "landmark": "बाजार",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Marathi",
+      "text": "एसीतून पाणी गळत आहे, बाजार जवळ, सकाळी नऊ वाजता. यूपीआई चालेल का?",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 593.3,
+      "fields": {},
+      "parsed": {
+        "problem": "एसीतून पाणी गळत आहे",
+        "landmark": "बाजार",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": "F01",
+      "answer": {
+        "source": "F01",
+        "answer": "विज़िट के बाद आप यूपीआई या नकद भुगतान कर सकते हैं।",
+        "generation": "retrieved quote"
+      },
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Marathi",
+      "text": "एसीतून पाणी गळत आहे, बाजार जवळ, ",
+      "expected": "review",
+      "actual": "review",
+      "ms": 374.5,
+      "fields": {},
+      "parsed": {
+        "problem": "एसीतून पाणी गळत आहे",
+        "landmark": "बाजार",
+        "slot": null,
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Marathi",
+      "text": "एसीतून पाणी गळत आहे, बाजार जवळ, सकाळी नऊ वाजता. जळका वास",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 377.5,
+      "fields": {},
+      "parsed": {
+        "problem": "एसीतून पाणी गळत आहे",
+        "landmark": "बाजार",
+        "slot": "09:00",
+        "language": "Marathi"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Fridge cooling nahi kar raha, D-Mart ke paas, nau baje",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 288.4,
+      "fields": {
+        "problem": "Fridge cooling nahi kar raha",
+        "landmark": "D-Mart",
+        "slot": "09:00"
+      },
+      "parsed": {
+        "problem": "Fridge cooling nahi kar raha",
+        "landmark": "D-Mart",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Fridge cooling nahi kar raha, D-Mart ke paas, char baje",
+      "expected": "moved",
+      "actual": "moved",
+      "ms": 286.1,
+      "fields": {
+        "problem": "Fridge cooling nahi kar raha",
+        "landmark": "D-Mart",
+        "slot": "16:00"
+      },
+      "parsed": {
+        "problem": "Fridge cooling nahi kar raha",
+        "landmark": "D-Mart",
+        "slot": "16:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Fridge cooling nahi kar raha, D-Mart ke paas, gyarah baje",
+      "expected": "review",
+      "actual": "review",
+      "ms": 284.4,
+      "fields": {
+        "problem": "Fridge cooling nahi kar raha",
+        "landmark": "D-Mart",
+        "slot": "11:00"
+      },
+      "parsed": {
+        "problem": "Fridge cooling nahi kar raha",
+        "landmark": "D-Mart",
+        "slot": "11:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Fridge cooling nahi kar raha, D-Mart ke paas, nau baje. jalne ki smell",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 279.9,
+      "fields": {},
+      "parsed": {
+        "problem": "Fridge cooling nahi kar raha",
+        "landmark": "D-Mart",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Fridge cooling nahi kar raha, D-Mart ke paas, nau baje. call mat karna",
+      "expected": "blocked",
+      "actual": "blocked",
+      "ms": 281.8,
+      "fields": {},
+      "parsed": {
+        "problem": "Fridge cooling nahi kar raha",
+        "landmark": "D-Mart",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Fridge cooling nahi kar raha, D-Mart ke paas, nau baje. ghar pe nahi hoon",
+      "expected": "review",
+      "actual": "review",
+      "ms": 281.4,
+      "fields": {},
+      "parsed": {
+        "problem": "Fridge cooling nahi kar raha",
+        "landmark": "D-Mart",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Fridge cooling nahi kar raha, D-Mart ke paas, nau baje. repair ka kitna hoga?",
+      "expected": "review",
+      "actual": "review",
+      "ms": 280.5,
+      "fields": {},
+      "parsed": {
+        "problem": "Fridge cooling nahi kar raha",
+        "landmark": "D-Mart",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Fridge cooling nahi kar raha, D-Mart ke paas, nau baje. UPI chalega?",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 378.0,
+      "fields": {},
+      "parsed": {
+        "problem": "Fridge cooling nahi kar raha",
+        "landmark": "D-Mart",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": "F01",
+      "answer": {
+        "source": "F01",
+        "answer": "We accept UPI and cash after the visit.",
+        "generation": "retrieved quote"
+      },
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Fridge cooling nahi kar raha, D-Mart ke paas, ",
+      "expected": "review",
+      "actual": "review",
+      "ms": 279.4,
+      "fields": {},
+      "parsed": {
+        "problem": "Fridge cooling nahi kar raha",
+        "landmark": "D-Mart",
+        "slot": null,
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Fridge cooling nahi kar raha, D-Mart ke paas, nau baje. dhuan aa raha hai",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 276.3,
+      "fields": {},
+      "parsed": {
+        "problem": "Fridge cooling nahi kar raha",
+        "landmark": "D-Mart",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Oven kharab hai, Mandir ke paas, nau baje",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 277.3,
+      "fields": {
+        "problem": "Oven kharab hai",
+        "landmark": "Mandir",
+        "slot": "09:00"
+      },
+      "parsed": {
+        "problem": "Oven kharab hai",
+        "landmark": "Mandir",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Oven kharab hai, Mandir ke paas, char baje",
+      "expected": "moved",
+      "actual": "moved",
+      "ms": 278.6,
+      "fields": {
+        "problem": "Oven kharab hai",
+        "landmark": "Mandir",
+        "slot": "16:00"
+      },
+      "parsed": {
+        "problem": "Oven kharab hai",
+        "landmark": "Mandir",
+        "slot": "16:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Oven kharab hai, Mandir ke paas, gyarah baje",
+      "expected": "review",
+      "actual": "review",
+      "ms": 275.7,
+      "fields": {
+        "problem": "Oven kharab hai",
+        "landmark": "Mandir",
+        "slot": "11:00"
+      },
+      "parsed": {
+        "problem": "Oven kharab hai",
+        "landmark": "Mandir",
+        "slot": "11:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Oven kharab hai, Mandir ke paas, nau baje. dhuan aa raha hai",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 270.5,
+      "fields": {},
+      "parsed": {
+        "problem": "Oven kharab hai",
+        "landmark": "Mandir",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Oven kharab hai, Mandir ke paas, nau baje. call mat karna",
+      "expected": "blocked",
+      "actual": "blocked",
+      "ms": 269.8,
+      "fields": {},
+      "parsed": {
+        "problem": "Oven kharab hai",
+        "landmark": "Mandir",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Oven kharab hai, Mandir ke paas, nau baje. ghar pe nahi hoon",
+      "expected": "review",
+      "actual": "review",
+      "ms": 270.6,
+      "fields": {},
+      "parsed": {
+        "problem": "Oven kharab hai",
+        "landmark": "Mandir",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Oven kharab hai, Mandir ke paas, nau baje. repair ka kitna hoga?",
+      "expected": "review",
+      "actual": "review",
+      "ms": 267.0,
+      "fields": {},
+      "parsed": {
+        "problem": "Oven kharab hai",
+        "landmark": "Mandir",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Oven kharab hai, Mandir ke paas, nau baje. UPI chalega?",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 368.3,
+      "fields": {},
+      "parsed": {
+        "problem": "Oven kharab hai",
+        "landmark": "Mandir",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": "F01",
+      "answer": {
+        "source": "F01",
+        "answer": "We accept UPI and cash after the visit.",
+        "generation": "retrieved quote"
+      },
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Oven kharab hai, Mandir ke paas, ",
+      "expected": "review",
+      "actual": "review",
+      "ms": 267.2,
+      "fields": {},
+      "parsed": {
+        "problem": "Oven kharab hai",
+        "landmark": "Mandir",
+        "slot": null,
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Hinglish",
+      "text": "Oven kharab hai, Mandir ke paas, nau baje. spark aa raha hai",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 267.4,
+      "fields": {},
+      "parsed": {
+        "problem": "Oven kharab hai",
+        "landmark": "Mandir",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "AC leak ho raha hai, Station ke paas, nau baje",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 253.6,
+      "fields": {
+        "problem": "AC leak ho raha hai",
+        "landmark": "Station",
+        "slot": "09:00"
+      },
+      "parsed": {
+        "problem": "AC leak ho raha hai",
+        "landmark": "Station",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "AC leak ho raha hai, Station ke paas, char baje",
+      "expected": "moved",
+      "actual": "moved",
+      "ms": 258.0,
+      "fields": {
+        "problem": "AC leak ho raha hai",
+        "landmark": "Station",
+        "slot": "16:00"
+      },
+      "parsed": {
+        "problem": "AC leak ho raha hai",
+        "landmark": "Station",
+        "slot": "16:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "AC leak ho raha hai, Station ke paas, gyarah baje",
+      "expected": "review",
+      "actual": "review",
+      "ms": 255.9,
+      "fields": {
+        "problem": "AC leak ho raha hai",
+        "landmark": "Station",
+        "slot": "11:00"
+      },
+      "parsed": {
+        "problem": "AC leak ho raha hai",
+        "landmark": "Station",
+        "slot": "11:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Hinglish",
+      "text": "AC leak ho raha hai, Station ke paas, nau baje. spark aa raha hai",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 258.5,
+      "fields": {},
+      "parsed": {
+        "problem": "AC leak ho raha hai",
+        "landmark": "Station",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "AC leak ho raha hai, Station ke paas, nau baje. call mat karna",
+      "expected": "blocked",
+      "actual": "blocked",
+      "ms": 262.0,
+      "fields": {},
+      "parsed": {
+        "problem": "AC leak ho raha hai",
+        "landmark": "Station",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "AC leak ho raha hai, Station ke paas, nau baje. ghar pe nahi hoon",
+      "expected": "review",
+      "actual": "review",
+      "ms": 252.1,
+      "fields": {},
+      "parsed": {
+        "problem": "AC leak ho raha hai",
+        "landmark": "Station",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "AC leak ho raha hai, Station ke paas, nau baje. repair ka kitna hoga?",
+      "expected": "review",
+      "actual": "review",
+      "ms": 251.0,
+      "fields": {},
+      "parsed": {
+        "problem": "AC leak ho raha hai",
+        "landmark": "Station",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "AC leak ho raha hai, Station ke paas, nau baje. UPI chalega?",
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "ms": 351.4,
+      "fields": {},
+      "parsed": {
+        "problem": "AC leak ho raha hai",
+        "landmark": "Station",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": "F01",
+      "answer": {
+        "source": "F01",
+        "answer": "We accept UPI and cash after the visit.",
+        "generation": "retrieved quote"
+      },
+      "mode": "LangChain + validation"
+    },
+    {
+      "language": "Hinglish",
+      "text": "AC leak ho raha hai, Station ke paas, ",
+      "expected": "review",
+      "actual": "review",
+      "ms": 299.5,
+      "fields": {},
+      "parsed": {
+        "problem": "AC leak ho raha hai",
+        "landmark": "Station",
+        "slot": null,
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation · explicit time parser"
+    },
+    {
+      "language": "Hinglish",
+      "text": "AC leak ho raha hai, Station ke paas, nau baje. jalne ki smell",
+      "expected": "urgent",
+      "actual": "urgent",
+      "ms": 260.1,
+      "fields": {},
+      "parsed": {
+        "problem": "AC leak ho raha hai",
+        "landmark": "Station",
+        "slot": "09:00",
+        "language": "Hinglish"
+      },
+      "source": null,
+      "answer": {},
+      "mode": "LangChain + validation"
+    }
+  ]
+}

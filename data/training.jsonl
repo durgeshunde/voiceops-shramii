@@ -1,0 +1,10 @@
+{"input":"Fridge leaking, near West Gate, 9 am.","output":{"problem":"Fridge leaking","landmark":"West Gate","slot":"09:00"}}
+{"input":"AC is noisy, opposite Central Bank, 11 am.","output":{"problem":"AC is noisy","landmark":"Central Bank","slot":"11:00"}}
+{"input":"Oven not heating, near Tower A, 2 pm.","output":{"problem":"Oven not heating","landmark":"Tower A","slot":"14:00"}}
+{"input":"Washer will not spin, beside Pine Mall, 4 pm.","output":{"problem":"Washer will not spin","landmark":"Pine Mall","slot":"16:00"}}
+{"input":"Fridge is noisy, maybe after lunch.","output":{"problem":"Fridge is noisy","landmark":null,"slot":null}}
+{"input":"फ्रिज बंद है, मंदिर के पास, सुबह 9 बजे।","output":{"problem":"फ्रिज बंद है","landmark":"मंदिर","slot":"09:00"}}
+{"input":"एसी से पानी टपक रहा है, स्कूल के पास, 11 बजे।","output":{"problem":"एसी से पानी टपक रहा है","landmark":"स्कूल","slot":"11:00"}}
+{"input":"मशीन चल नहीं रही, बाजार के पास, दोपहर 2 बजे।","output":{"problem":"मशीन चल नहीं रही","landmark":"बाजार","slot":"14:00"}}
+{"input":"ओवन खराब है, बैंक के पास, शाम 4 बजे।","output":{"problem":"ओवन खराब है","landmark":"बैंक","slot":"16:00"}}
+{"input":"फ्रिज से जलने की गंध आ रही है।","output":{"problem":"फ्रिज से जलने की गंध आ रही है","landmark":null,"slot":null}}

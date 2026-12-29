@@ -1,0 +1,3663 @@
+{
+  "board": {
+    "shift": "94527667-9a7e-4fd4-8a49-10154e5d793d",
+    "day": "2026-12-29",
+    "visits": [
+      {
+        "id": 0,
+        "name": "Anaya Shah",
+        "appliance": "Fridge",
+        "status": "confirmed",
+        "reason": "All details verified for the reserved time.",
+        "original": 0,
+        "do_not_call": false,
+        "slot": 0,
+        "tech": 0
+      },
+      {
+        "id": 1,
+        "name": "Dev Nair",
+        "appliance": "Washer",
+        "status": "confirmed",
+        "reason": "All details verified for the reserved time.",
+        "original": 1,
+        "do_not_call": false,
+        "slot": 0,
+        "tech": 1
+      },
+      {
+        "id": 2,
+        "name": "Meera Joshi",
+        "appliance": "AC",
+        "status": "cancelled",
+        "reason": "Customer pressed 2. Release this booking.",
+        "original": 2,
+        "do_not_call": false,
+        "slot": null,
+        "tech": null
+      },
+      {
+        "id": 3,
+        "name": "Arjun Sen",
+        "appliance": "Oven",
+        "status": "urgent",
+        "reason": "Safety risk. Escalate immediately and suspend routine dispatch.",
+        "original": 3,
+        "do_not_call": false,
+        "slot": 1,
+        "tech": 0
+      },
+      {
+        "id": 4,
+        "name": "Tara Roy",
+        "appliance": "Fridge",
+        "status": "confirmed",
+        "reason": "All details verified for the reserved time.",
+        "original": 4,
+        "do_not_call": false,
+        "slot": 1,
+        "tech": 1
+      },
+      {
+        "id": 5,
+        "name": "Neil Jain",
+        "appliance": "AC",
+        "status": "confirmed",
+        "reason": "All details verified for the reserved time.",
+        "original": 5,
+        "do_not_call": false,
+        "slot": 1,
+        "tech": 2
+      },
+      {
+        "id": 6,
+        "name": "Riya Dev",
+        "appliance": "Washer",
+        "status": "moved",
+        "reason": "Moved to 16:00 with Rohan Das, nearest available at 12.2 km straight-line.",
+        "original": 6,
+        "do_not_call": false,
+        "slot": 3,
+        "tech": 2
+      },
+      {
+        "id": 7,
+        "name": "Aman Ali",
+        "appliance": "Fridge",
+        "status": "confirmed",
+        "reason": "All details verified for the reserved time.",
+        "original": 7,
+        "do_not_call": false,
+        "slot": 2,
+        "tech": 1
+      },
+      {
+        "id": 8,
+        "name": "Sara Paul",
+        "appliance": "AC",
+        "status": "retry",
+        "reason": "No answer. Retry once and retain the slot.",
+        "original": 8,
+        "do_not_call": false,
+        "slot": 2,
+        "tech": 2
+      },
+      {
+        "id": 9,
+        "name": "Om Patil",
+        "appliance": "Oven",
+        "status": "confirmed",
+        "reason": "All details verified for the reserved time.",
+        "original": 9,
+        "do_not_call": false,
+        "slot": 3,
+        "tech": 0
+      },
+      {
+        "id": 10,
+        "name": "Kavya Soni",
+        "appliance": "AC",
+        "status": "backfill",
+        "reason": "First pre-approved customer in queue",
+        "original": 2,
+        "do_not_call": false,
+        "slot": 0,
+        "tech": 2
+      },
+      {
+        "id": 11,
+        "name": "Jay Bose",
+        "appliance": "Fridge",
+        "status": "backfill",
+        "reason": "First pre-approved customer in queue",
+        "original": 6,
+        "do_not_call": false,
+        "slot": 2,
+        "tech": 0
+      }
+    ],
+    "waiting": [
+      {
+        "name": "Nina Mehta",
+        "appliance": "Washer"
+      },
+      {
+        "name": "Zoya Khan",
+        "appliance": "Oven"
+      }
+    ],
+    "events": [
+      {
+        "faq": {},
+        "key": "1",
+        "mode": "LangChain + validation · explicit time parser",
+        "path": [
+          "Calling",
+          "Details",
+          "FAQ",
+          "Decision",
+          "Reserve"
+        ],
+        "text": "Oven not heating, opposite Central Bank, 4 pm.",
+        "event": "f8b46081-8cc2-45d5-90e9-8f46f1d26f39",
+        "route": "details",
+        "shift": "94527667-9a7e-4fd4-8a49-10154e5d793d",
+        "spans": [
+          {
+            "node": "Calling",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "Oven not heating, opposite Central Bank, 4 pm."
+            },
+            "outputs": {
+              "route": "details",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+            }
+          },
+          {
+            "node": "Details",
+            "phase": "done",
+            "ms": 255.65,
+            "inputs": {
+              "key": "1",
+              "text": "Oven not heating, opposite Central Bank, 4 pm.",
+              "route": "details"
+            },
+            "outputs": {
+              "details": {
+                "problem": "Oven not heating",
+                "landmark": "Central Bank",
+                "slot": "16:00",
+                "language": "English"
+              },
+              "mode": "LangChain + validation · explicit time parser"
+            }
+          },
+          {
+            "node": "FAQ",
+            "phase": "done",
+            "ms": 0.39,
+            "inputs": {
+              "key": "1",
+              "text": "Oven not heating, opposite Central Bank, 4 pm.",
+              "details": {
+                "problem": "Oven not heating",
+                "landmark": "Central Bank",
+                "slot": "16:00",
+                "language": "English"
+              },
+              "route": "details"
+            },
+            "outputs": {
+              "faq": {}
+            }
+          },
+          {
+            "node": "Decision",
+            "phase": "done",
+            "ms": 0.01,
+            "inputs": {
+              "key": "1",
+              "text": "Oven not heating, opposite Central Bank, 4 pm.",
+              "details": {
+                "problem": "Oven not heating",
+                "landmark": "Central Bank",
+                "slot": "16:00",
+                "language": "English"
+              },
+              "route": "details",
+              "faq": {}
+            },
+            "outputs": {
+              "status": "confirmed",
+              "reason": "All details verified for the reserved time.",
+              "optout": false
+            }
+          },
+          {
+            "node": "Reserve",
+            "phase": "done",
+            "ms": 2.27,
+            "inputs": {
+              "key": "1",
+              "text": "Oven not heating, opposite Central Bank, 4 pm.",
+              "details": {
+                "problem": "Oven not heating",
+                "landmark": "Central Bank",
+                "slot": "16:00",
+                "language": "English"
+              },
+              "route": "details",
+              "status": "confirmed",
+              "faq": {}
+            },
+            "outputs": {
+              "customer": 9,
+              "key": "1",
+              "text": "Oven not heating, opposite Central Bank, 4 pm.",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "route": "details",
+              "details": {
+                "problem": "Oven not heating",
+                "landmark": "Central Bank",
+                "slot": "16:00",
+                "language": "English"
+              },
+              "mode": "LangChain + validation · explicit time parser",
+              "faq": {},
+              "status": "confirmed",
+              "reason": "All details verified for the reserved time.",
+              "optout": false,
+              "backfill": null,
+              "handoff": false
+            }
+          },
+          {
+            "node": "Audit",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "Oven not heating, opposite Central Bank, 4 pm.",
+              "details": {
+                "problem": "Oven not heating",
+                "landmark": "Central Bank",
+                "slot": "16:00",
+                "language": "English"
+              },
+              "route": "details",
+              "status": "confirmed",
+              "faq": {}
+            },
+            "outputs": {
+              "mode": "LangChain + validation · explicit time parser"
+            }
+          }
+        ],
+        "optout": false,
+        "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "reason": "All details verified for the reserved time.",
+        "status": "confirmed",
+        "details": {
+          "slot": "16:00",
+          "problem": "Oven not heating",
+          "landmark": "Central Bank",
+          "language": "English"
+        },
+        "handoff": false,
+        "backfill": null,
+        "customer": 9,
+        "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+        "transcript": [
+          "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "1",
+          "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+          "Oven not heating, opposite Central Bank, 4 pm.",
+          "Your original time is confirmed."
+        ],
+        "synced": true
+      },
+      {
+        "key": "",
+        "path": [
+          "Calling",
+          "Decision",
+          "Reserve"
+        ],
+        "text": "",
+        "event": "a917896e-6b75-4021-8d52-87362621c5c0",
+        "route": "retry",
+        "shift": "94527667-9a7e-4fd4-8a49-10154e5d793d",
+        "spans": [
+          {
+            "node": "Calling",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "",
+              "text": ""
+            },
+            "outputs": {
+              "route": "retry",
+              "response": "No answer. Hold the slot for a retry.",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+            }
+          },
+          {
+            "node": "Decision",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "",
+              "text": "",
+              "route": "retry"
+            },
+            "outputs": {
+              "status": "retry",
+              "reason": "No answer. Retry once and retain the slot.",
+              "optout": false
+            }
+          },
+          {
+            "node": "Reserve",
+            "phase": "done",
+            "ms": 1.88,
+            "inputs": {
+              "key": "",
+              "text": "",
+              "route": "retry",
+              "status": "retry"
+            },
+            "outputs": {
+              "customer": 8,
+              "key": "",
+              "text": "",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "response": "No answer. Hold the slot for a retry.",
+              "route": "retry",
+              "status": "retry",
+              "reason": "No answer. Retry once and retain the slot.",
+              "optout": false,
+              "backfill": null,
+              "handoff": false
+            }
+          },
+          {
+            "node": "Audit",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "",
+              "text": "",
+              "route": "retry",
+              "status": "retry"
+            },
+            "outputs": {
+              "mode": "Keypad"
+            }
+          }
+        ],
+        "optout": false,
+        "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "reason": "No answer. Retry once and retain the slot.",
+        "status": "retry",
+        "handoff": false,
+        "backfill": null,
+        "customer": 8,
+        "response": "No answer. Hold the slot for a retry.",
+        "transcript": [
+          "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "No answer",
+          "No answer. Hold the slot for a retry.",
+          "No booking change."
+        ],
+        "synced": true
+      },
+      {
+        "faq": {},
+        "key": "1",
+        "mode": "Rules after OutputParserException",
+        "path": [
+          "Calling",
+          "Details",
+          "FAQ",
+          "Decision",
+          "Reserve"
+        ],
+        "text": "फ्रिज ठंडा नहीं कर रहा, स्कूल के पास, दोपहर 2 बजे।",
+        "event": "86e806db-06b5-4b19-b261-a4d121f41ca9",
+        "route": "details",
+        "shift": "94527667-9a7e-4fd4-8a49-10154e5d793d",
+        "spans": [
+          {
+            "node": "Calling",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "फ्रिज ठंडा नहीं कर रहा, स्कूल के पास, दोपहर 2 बजे।"
+            },
+            "outputs": {
+              "route": "details",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+            }
+          },
+          {
+            "node": "Details",
+            "phase": "done",
+            "ms": 422.88,
+            "inputs": {
+              "key": "1",
+              "text": "फ्रिज ठंडा नहीं कर रहा, स्कूल के पास, दोपहर 2 बजे।",
+              "route": "details"
+            },
+            "outputs": {
+              "details": {
+                "problem": "फ्रिज ठंडा नहीं कर रहा",
+                "landmark": "स्कूल",
+                "slot": "14:00",
+                "language": "Hindi"
+              },
+              "mode": "Rules after OutputParserException"
+            }
+          },
+          {
+            "node": "FAQ",
+            "phase": "done",
+            "ms": 0.44,
+            "inputs": {
+              "key": "1",
+              "text": "फ्रिज ठंडा नहीं कर रहा, स्कूल के पास, दोपहर 2 बजे।",
+              "details": {
+                "problem": "फ्रिज ठंडा नहीं कर रहा",
+                "landmark": "स्कूल",
+                "slot": "14:00",
+                "language": "Hindi"
+              },
+              "route": "details"
+            },
+            "outputs": {
+              "faq": {}
+            }
+          },
+          {
+            "node": "Decision",
+            "phase": "done",
+            "ms": 0.01,
+            "inputs": {
+              "key": "1",
+              "text": "फ्रिज ठंडा नहीं कर रहा, स्कूल के पास, दोपहर 2 बजे।",
+              "details": {
+                "problem": "फ्रिज ठंडा नहीं कर रहा",
+                "landmark": "स्कूल",
+                "slot": "14:00",
+                "language": "Hindi"
+              },
+              "route": "details",
+              "faq": {}
+            },
+            "outputs": {
+              "status": "confirmed",
+              "reason": "All details verified for the reserved time.",
+              "optout": false
+            }
+          },
+          {
+            "node": "Reserve",
+            "phase": "done",
+            "ms": 2.51,
+            "inputs": {
+              "key": "1",
+              "text": "फ्रिज ठंडा नहीं कर रहा, स्कूल के पास, दोपहर 2 बजे।",
+              "details": {
+                "problem": "फ्रिज ठंडा नहीं कर रहा",
+                "landmark": "स्कूल",
+                "slot": "14:00",
+                "language": "Hindi"
+              },
+              "route": "details",
+              "status": "confirmed",
+              "faq": {}
+            },
+            "outputs": {
+              "customer": 7,
+              "key": "1",
+              "text": "फ्रिज ठंडा नहीं कर रहा, स्कूल के पास, दोपहर 2 बजे।",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "route": "details",
+              "details": {
+                "problem": "फ्रिज ठंडा नहीं कर रहा",
+                "landmark": "स्कूल",
+                "slot": "14:00",
+                "language": "Hindi"
+              },
+              "mode": "Rules after OutputParserException",
+              "faq": {},
+              "status": "confirmed",
+              "reason": "All details verified for the reserved time.",
+              "optout": false,
+              "backfill": null,
+              "handoff": false
+            }
+          },
+          {
+            "node": "Audit",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "फ्रिज ठंडा नहीं कर रहा, स्कूल के पास, दोपहर 2 बजे।",
+              "details": {
+                "problem": "फ्रिज ठंडा नहीं कर रहा",
+                "landmark": "स्कूल",
+                "slot": "14:00",
+                "language": "Hindi"
+              },
+              "route": "details",
+              "status": "confirmed",
+              "faq": {}
+            },
+            "outputs": {
+              "mode": "Rules after OutputParserException"
+            }
+          }
+        ],
+        "optout": false,
+        "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "reason": "All details verified for the reserved time.",
+        "status": "confirmed",
+        "details": {
+          "slot": "14:00",
+          "problem": "फ्रिज ठंडा नहीं कर रहा",
+          "landmark": "स्कूल",
+          "language": "Hindi"
+        },
+        "handoff": false,
+        "backfill": null,
+        "customer": 7,
+        "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+        "transcript": [
+          "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "1",
+          "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+          "फ्रिज ठंडा नहीं कर रहा, स्कूल के पास, दोपहर 2 बजे।",
+          "Your original time is confirmed."
+        ],
+        "synced": true
+      },
+      {
+        "faq": {},
+        "key": "3",
+        "mode": "LangChain + validation · explicit time parser",
+        "path": [
+          "Calling",
+          "Details",
+          "FAQ",
+          "Decision",
+          "Reserve"
+        ],
+        "text": "Washer will not spin, near West Gate, 4 pm.",
+        "event": "8d0e7468-969a-4864-886d-e30c95ebf333",
+        "route": "details",
+        "shift": "94527667-9a7e-4fd4-8a49-10154e5d793d",
+        "spans": [
+          {
+            "node": "Calling",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "3",
+              "text": "Washer will not spin, near West Gate, 4 pm."
+            },
+            "outputs": {
+              "route": "details",
+              "response": "Let's find a different time. What is the appliance problem, nearest landmark and preferred time?",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+            }
+          },
+          {
+            "node": "Details",
+            "phase": "done",
+            "ms": 249.49,
+            "inputs": {
+              "key": "3",
+              "text": "Washer will not spin, near West Gate, 4 pm.",
+              "route": "details"
+            },
+            "outputs": {
+              "details": {
+                "problem": "Washer will not spin",
+                "landmark": "West Gate",
+                "slot": "16:00",
+                "language": "English"
+              },
+              "mode": "LangChain + validation · explicit time parser"
+            }
+          },
+          {
+            "node": "FAQ",
+            "phase": "done",
+            "ms": 0.4,
+            "inputs": {
+              "key": "3",
+              "text": "Washer will not spin, near West Gate, 4 pm.",
+              "details": {
+                "problem": "Washer will not spin",
+                "landmark": "West Gate",
+                "slot": "16:00",
+                "language": "English"
+              },
+              "route": "details"
+            },
+            "outputs": {
+              "faq": {}
+            }
+          },
+          {
+            "node": "Decision",
+            "phase": "done",
+            "ms": 0.01,
+            "inputs": {
+              "key": "3",
+              "text": "Washer will not spin, near West Gate, 4 pm.",
+              "details": {
+                "problem": "Washer will not spin",
+                "landmark": "West Gate",
+                "slot": "16:00",
+                "language": "English"
+              },
+              "route": "details",
+              "faq": {}
+            },
+            "outputs": {
+              "status": "confirmed",
+              "reason": "All details verified for the reserved time.",
+              "optout": false
+            }
+          },
+          {
+            "node": "Reserve",
+            "phase": "done",
+            "ms": 3.21,
+            "inputs": {
+              "key": "3",
+              "text": "Washer will not spin, near West Gate, 4 pm.",
+              "details": {
+                "problem": "Washer will not spin",
+                "landmark": "West Gate",
+                "slot": "16:00",
+                "language": "English"
+              },
+              "route": "details",
+              "status": "confirmed",
+              "faq": {}
+            },
+            "outputs": {
+              "customer": 6,
+              "key": "3",
+              "text": "Washer will not spin, near West Gate, 4 pm.",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "response": "Let's find a different time. What is the appliance problem, nearest landmark and preferred time?",
+              "route": "details",
+              "details": {
+                "problem": "Washer will not spin",
+                "landmark": "West Gate",
+                "slot": "16:00",
+                "language": "English"
+              },
+              "mode": "LangChain + validation · explicit time parser",
+              "faq": {},
+              "status": "moved",
+              "reason": "Moved to 16:00 with Rohan Das, nearest available at 12.2 km straight-line.",
+              "optout": false,
+              "candidates": [
+                {
+                  "tech": 2,
+                  "origin": "Kharadi",
+                  "destination": "Deccan",
+                  "km": 12.2
+                },
+                {
+                  "tech": 1,
+                  "origin": "Wakad",
+                  "destination": "Deccan",
+                  "km": 12.58
+                }
+              ],
+              "backfill": "Jay Bose",
+              "handoff": false
+            }
+          },
+          {
+            "node": "Audit",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "3",
+              "text": "Washer will not spin, near West Gate, 4 pm.",
+              "details": {
+                "problem": "Washer will not spin",
+                "landmark": "West Gate",
+                "slot": "16:00",
+                "language": "English"
+              },
+              "route": "details",
+              "status": "moved",
+              "faq": {}
+            },
+            "outputs": {
+              "mode": "LangChain + validation · explicit time parser"
+            }
+          }
+        ],
+        "optout": false,
+        "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "reason": "Moved to 16:00 with Rohan Das, nearest available at 12.2 km straight-line.",
+        "status": "moved",
+        "details": {
+          "slot": "16:00",
+          "problem": "Washer will not spin",
+          "landmark": "West Gate",
+          "language": "English"
+        },
+        "handoff": false,
+        "backfill": "Jay Bose",
+        "customer": 6,
+        "response": "Let's find a different time. What is the appliance problem, nearest landmark and preferred time?",
+        "candidates": [
+          {
+            "km": 12.2,
+            "tech": 2,
+            "origin": "Kharadi",
+            "destination": "Deccan"
+          },
+          {
+            "km": 12.58,
+            "tech": 1,
+            "origin": "Wakad",
+            "destination": "Deccan"
+          }
+        ],
+        "transcript": [
+          "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "3",
+          "Let's find a different time. What is the appliance problem, nearest landmark and preferred time?",
+          "Washer will not spin, near West Gate, 4 pm.",
+          "Moved to 16:00 with Rohan Das, nearest available at 12.2 km straight-line."
+        ],
+        "synced": true
+      },
+      {
+        "faq": {},
+        "key": "1",
+        "mode": "LangChain + validation",
+        "path": [
+          "Calling",
+          "Details",
+          "FAQ",
+          "Decision",
+          "Reserve"
+        ],
+        "text": "AC is leaking, near Lotus Mall, 11 am.",
+        "event": "d4b065ba-b1ee-421b-98d7-7429ac44b2f3",
+        "route": "details",
+        "shift": "94527667-9a7e-4fd4-8a49-10154e5d793d",
+        "spans": [
+          {
+            "node": "Calling",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "AC is leaking, near Lotus Mall, 11 am."
+            },
+            "outputs": {
+              "route": "details",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+            }
+          },
+          {
+            "node": "Details",
+            "phase": "done",
+            "ms": 241.72,
+            "inputs": {
+              "key": "1",
+              "text": "AC is leaking, near Lotus Mall, 11 am.",
+              "route": "details"
+            },
+            "outputs": {
+              "details": {
+                "problem": "AC is leaking",
+                "landmark": "Lotus Mall",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "mode": "LangChain + validation"
+            }
+          },
+          {
+            "node": "FAQ",
+            "phase": "done",
+            "ms": 0.39,
+            "inputs": {
+              "key": "1",
+              "text": "AC is leaking, near Lotus Mall, 11 am.",
+              "details": {
+                "problem": "AC is leaking",
+                "landmark": "Lotus Mall",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "route": "details"
+            },
+            "outputs": {
+              "faq": {}
+            }
+          },
+          {
+            "node": "Decision",
+            "phase": "done",
+            "ms": 0.01,
+            "inputs": {
+              "key": "1",
+              "text": "AC is leaking, near Lotus Mall, 11 am.",
+              "details": {
+                "problem": "AC is leaking",
+                "landmark": "Lotus Mall",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "route": "details",
+              "faq": {}
+            },
+            "outputs": {
+              "status": "confirmed",
+              "reason": "All details verified for the reserved time.",
+              "optout": false
+            }
+          },
+          {
+            "node": "Reserve",
+            "phase": "done",
+            "ms": 2.57,
+            "inputs": {
+              "key": "1",
+              "text": "AC is leaking, near Lotus Mall, 11 am.",
+              "details": {
+                "problem": "AC is leaking",
+                "landmark": "Lotus Mall",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "route": "details",
+              "status": "confirmed",
+              "faq": {}
+            },
+            "outputs": {
+              "customer": 5,
+              "key": "1",
+              "text": "AC is leaking, near Lotus Mall, 11 am.",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "route": "details",
+              "details": {
+                "problem": "AC is leaking",
+                "landmark": "Lotus Mall",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "mode": "LangChain + validation",
+              "faq": {},
+              "status": "confirmed",
+              "reason": "All details verified for the reserved time.",
+              "optout": false,
+              "backfill": null,
+              "handoff": false
+            }
+          },
+          {
+            "node": "Audit",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "AC is leaking, near Lotus Mall, 11 am.",
+              "details": {
+                "problem": "AC is leaking",
+                "landmark": "Lotus Mall",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "route": "details",
+              "status": "confirmed",
+              "faq": {}
+            },
+            "outputs": {
+              "mode": "LangChain + validation"
+            }
+          }
+        ],
+        "optout": false,
+        "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "reason": "All details verified for the reserved time.",
+        "status": "confirmed",
+        "details": {
+          "slot": "11:00",
+          "problem": "AC is leaking",
+          "landmark": "Lotus Mall",
+          "language": "English"
+        },
+        "handoff": false,
+        "backfill": null,
+        "customer": 5,
+        "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+        "transcript": [
+          "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "1",
+          "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+          "AC is leaking, near Lotus Mall, 11 am.",
+          "Your original time is confirmed."
+        ],
+        "synced": true
+      },
+      {
+        "faq": {
+          "answer": "We accept UPI and cash after the visit.",
+          "source": "F01",
+          "generation": "retrieved quote"
+        },
+        "key": "1",
+        "mode": "LangChain + validation",
+        "path": [
+          "Calling",
+          "Details",
+          "FAQ",
+          "Decision",
+          "Reserve"
+        ],
+        "text": "Fridge is noisy, beside Metro Gate, 11 am. Can I pay by UPI?",
+        "event": "6f0b08ed-b5ba-49fb-a709-8833078e89bf",
+        "route": "details",
+        "shift": "94527667-9a7e-4fd4-8a49-10154e5d793d",
+        "spans": [
+          {
+            "node": "Calling",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "Fridge is noisy, beside Metro Gate, 11 am. Can I pay by UPI?"
+            },
+            "outputs": {
+              "route": "details",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+            }
+          },
+          {
+            "node": "Details",
+            "phase": "done",
+            "ms": 242.46,
+            "inputs": {
+              "key": "1",
+              "text": "Fridge is noisy, beside Metro Gate, 11 am. Can I pay by UPI?",
+              "route": "details"
+            },
+            "outputs": {
+              "details": {
+                "problem": "Fridge is noisy",
+                "landmark": "Metro Gate",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "mode": "LangChain + validation"
+            }
+          },
+          {
+            "node": "FAQ",
+            "phase": "done",
+            "ms": 127.02,
+            "inputs": {
+              "key": "1",
+              "text": "Fridge is noisy, beside Metro Gate, 11 am. Can I pay by UPI?",
+              "details": {
+                "problem": "Fridge is noisy",
+                "landmark": "Metro Gate",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "route": "details"
+            },
+            "outputs": {
+              "faq": {
+                "source": "F01",
+                "answer": "We accept UPI and cash after the visit.",
+                "generation": "retrieved quote"
+              }
+            }
+          },
+          {
+            "node": "Decision",
+            "phase": "done",
+            "ms": 0.01,
+            "inputs": {
+              "key": "1",
+              "text": "Fridge is noisy, beside Metro Gate, 11 am. Can I pay by UPI?",
+              "details": {
+                "problem": "Fridge is noisy",
+                "landmark": "Metro Gate",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "route": "details",
+              "faq": {
+                "source": "F01",
+                "answer": "We accept UPI and cash after the visit.",
+                "generation": "retrieved quote"
+              }
+            },
+            "outputs": {
+              "status": "confirmed",
+              "reason": "All details verified for the reserved time.",
+              "optout": false
+            }
+          },
+          {
+            "node": "Reserve",
+            "phase": "done",
+            "ms": 2.63,
+            "inputs": {
+              "key": "1",
+              "text": "Fridge is noisy, beside Metro Gate, 11 am. Can I pay by UPI?",
+              "details": {
+                "problem": "Fridge is noisy",
+                "landmark": "Metro Gate",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "route": "details",
+              "status": "confirmed",
+              "faq": {
+                "source": "F01",
+                "answer": "We accept UPI and cash after the visit.",
+                "generation": "retrieved quote"
+              }
+            },
+            "outputs": {
+              "customer": 4,
+              "key": "1",
+              "text": "Fridge is noisy, beside Metro Gate, 11 am. Can I pay by UPI?",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "route": "details",
+              "details": {
+                "problem": "Fridge is noisy",
+                "landmark": "Metro Gate",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "mode": "LangChain + validation",
+              "faq": {
+                "source": "F01",
+                "answer": "We accept UPI and cash after the visit.",
+                "generation": "retrieved quote"
+              },
+              "status": "confirmed",
+              "reason": "All details verified for the reserved time.",
+              "optout": false,
+              "backfill": null,
+              "handoff": false
+            }
+          },
+          {
+            "node": "Audit",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "Fridge is noisy, beside Metro Gate, 11 am. Can I pay by UPI?",
+              "details": {
+                "problem": "Fridge is noisy",
+                "landmark": "Metro Gate",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "route": "details",
+              "status": "confirmed",
+              "faq": {
+                "source": "F01",
+                "answer": "We accept UPI and cash after the visit.",
+                "generation": "retrieved quote"
+              }
+            },
+            "outputs": {
+              "mode": "LangChain + validation"
+            }
+          }
+        ],
+        "optout": false,
+        "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "reason": "All details verified for the reserved time.",
+        "status": "confirmed",
+        "details": {
+          "slot": "11:00",
+          "problem": "Fridge is noisy",
+          "landmark": "Metro Gate",
+          "language": "English"
+        },
+        "handoff": false,
+        "backfill": null,
+        "customer": 4,
+        "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+        "transcript": [
+          "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "1",
+          "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+          "Fridge is noisy, beside Metro Gate, 11 am. Can I pay by UPI?",
+          "We accept UPI and cash after the visit.",
+          "Your original time is confirmed."
+        ],
+        "synced": true
+      },
+      {
+        "faq": {},
+        "key": "1",
+        "mode": "LangChain + validation",
+        "path": [
+          "Calling",
+          "Details",
+          "FAQ",
+          "Decision",
+          "Reserve"
+        ],
+        "text": "Burning smell from my oven, near Lake Road, 11 am.",
+        "event": "60b088f2-e123-425a-92b2-2b29e5fcf576",
+        "route": "details",
+        "shift": "94527667-9a7e-4fd4-8a49-10154e5d793d",
+        "spans": [
+          {
+            "node": "Calling",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "Burning smell from my oven, near Lake Road, 11 am."
+            },
+            "outputs": {
+              "route": "details",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+            }
+          },
+          {
+            "node": "Details",
+            "phase": "done",
+            "ms": 236.06,
+            "inputs": {
+              "key": "1",
+              "text": "Burning smell from my oven, near Lake Road, 11 am.",
+              "route": "details"
+            },
+            "outputs": {
+              "details": {
+                "problem": "Burning smell from my oven",
+                "landmark": "Lake Road",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "mode": "LangChain + validation"
+            }
+          },
+          {
+            "node": "FAQ",
+            "phase": "done",
+            "ms": 0.44,
+            "inputs": {
+              "key": "1",
+              "text": "Burning smell from my oven, near Lake Road, 11 am.",
+              "details": {
+                "problem": "Burning smell from my oven",
+                "landmark": "Lake Road",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "route": "details"
+            },
+            "outputs": {
+              "faq": {}
+            }
+          },
+          {
+            "node": "Decision",
+            "phase": "done",
+            "ms": 0.01,
+            "inputs": {
+              "key": "1",
+              "text": "Burning smell from my oven, near Lake Road, 11 am.",
+              "details": {
+                "problem": "Burning smell from my oven",
+                "landmark": "Lake Road",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "route": "details",
+              "faq": {}
+            },
+            "outputs": {
+              "status": "urgent",
+              "reason": "Safety risk. Escalate immediately and suspend routine dispatch.",
+              "optout": false
+            }
+          },
+          {
+            "node": "Reserve",
+            "phase": "done",
+            "ms": 2.42,
+            "inputs": {
+              "key": "1",
+              "text": "Burning smell from my oven, near Lake Road, 11 am.",
+              "details": {
+                "problem": "Burning smell from my oven",
+                "landmark": "Lake Road",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "route": "details",
+              "status": "urgent",
+              "faq": {}
+            },
+            "outputs": {
+              "customer": 3,
+              "key": "1",
+              "text": "Burning smell from my oven, near Lake Road, 11 am.",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "route": "details",
+              "details": {
+                "problem": "Burning smell from my oven",
+                "landmark": "Lake Road",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "mode": "LangChain + validation",
+              "faq": {},
+              "status": "urgent",
+              "reason": "Safety risk. Escalate immediately and suspend routine dispatch.",
+              "optout": false,
+              "backfill": null,
+              "handoff": true
+            }
+          },
+          {
+            "node": "Human",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "Burning smell from my oven, near Lake Road, 11 am.",
+              "details": {
+                "problem": "Burning smell from my oven",
+                "landmark": "Lake Road",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "route": "details",
+              "status": "urgent",
+              "faq": {}
+            },
+            "outputs": {}
+          },
+          {
+            "node": "Audit",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "Burning smell from my oven, near Lake Road, 11 am.",
+              "details": {
+                "problem": "Burning smell from my oven",
+                "landmark": "Lake Road",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "route": "details",
+              "status": "urgent",
+              "faq": {}
+            },
+            "outputs": {
+              "mode": "LangChain + validation"
+            }
+          }
+        ],
+        "optout": false,
+        "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "reason": "Safety risk. Escalate immediately and suspend routine dispatch.",
+        "status": "urgent",
+        "details": {
+          "slot": "11:00",
+          "problem": "Burning smell from my oven",
+          "landmark": "Lake Road",
+          "language": "English"
+        },
+        "handoff": true,
+        "backfill": null,
+        "customer": 3,
+        "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+        "transcript": [
+          "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "1",
+          "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+          "Burning smell from my oven, near Lake Road, 11 am.",
+          "I am flagging this for immediate human attention."
+        ],
+        "synced": true
+      },
+      {
+        "key": "2",
+        "path": [
+          "Calling",
+          "Decision",
+          "Reserve"
+        ],
+        "text": "",
+        "event": "79a7eaf0-f777-4a46-b04c-e40637e16590",
+        "route": "cancel",
+        "shift": "94527667-9a7e-4fd4-8a49-10154e5d793d",
+        "spans": [
+          {
+            "node": "Calling",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "2",
+              "text": ""
+            },
+            "outputs": {
+              "route": "cancel",
+              "response": "Your visit is cancelled.",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+            }
+          },
+          {
+            "node": "Decision",
+            "phase": "done",
+            "ms": 0.01,
+            "inputs": {
+              "key": "2",
+              "text": "",
+              "route": "cancel"
+            },
+            "outputs": {
+              "status": "cancelled",
+              "reason": "Customer pressed 2. Release this booking.",
+              "optout": false
+            }
+          },
+          {
+            "node": "Reserve",
+            "phase": "done",
+            "ms": 2.32,
+            "inputs": {
+              "key": "2",
+              "text": "",
+              "route": "cancel",
+              "status": "cancelled"
+            },
+            "outputs": {
+              "customer": 2,
+              "key": "2",
+              "text": "",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "response": "Your visit is cancelled.",
+              "route": "cancel",
+              "status": "cancelled",
+              "reason": "Customer pressed 2. Release this booking.",
+              "optout": false,
+              "backfill": "Kavya Soni",
+              "handoff": false
+            }
+          },
+          {
+            "node": "Audit",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "2",
+              "text": "",
+              "route": "cancel",
+              "status": "cancelled"
+            },
+            "outputs": {
+              "mode": "Keypad"
+            }
+          }
+        ],
+        "optout": false,
+        "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "reason": "Customer pressed 2. Release this booking.",
+        "status": "cancelled",
+        "handoff": false,
+        "backfill": "Kavya Soni",
+        "customer": 2,
+        "response": "Your visit is cancelled.",
+        "transcript": [
+          "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "2",
+          "Your visit is cancelled.",
+          "Your slot has been released."
+        ],
+        "synced": true
+      },
+      {
+        "faq": {},
+        "key": "1",
+        "mode": "LangChain + validation",
+        "path": [
+          "Calling",
+          "Details",
+          "FAQ",
+          "Decision",
+          "Reserve"
+        ],
+        "text": "वॉशिंग मशीन से पानी टपक रहा है, मंदिर के पास, सुबह 9 बजे।",
+        "event": "47990eba-f279-420e-b369-c02d90d84952",
+        "route": "details",
+        "shift": "94527667-9a7e-4fd4-8a49-10154e5d793d",
+        "spans": [
+          {
+            "node": "Calling",
+            "phase": "done",
+            "ms": 0.01,
+            "inputs": {
+              "key": "1",
+              "text": "वॉशिंग मशीन से पानी टपक रहा है, मंदिर के पास, सुबह 9 बजे।"
+            },
+            "outputs": {
+              "route": "details",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+            }
+          },
+          {
+            "node": "Details",
+            "phase": "done",
+            "ms": 502.99,
+            "inputs": {
+              "key": "1",
+              "text": "वॉशिंग मशीन से पानी टपक रहा है, मंदिर के पास, सुबह 9 बजे।",
+              "route": "details"
+            },
+            "outputs": {
+              "details": {
+                "problem": "वॉशिंग मशीन से पानी टपक रहा है",
+                "landmark": "मंदिर",
+                "slot": "09:00",
+                "language": "Hindi"
+              },
+              "mode": "LangChain + validation"
+            }
+          },
+          {
+            "node": "FAQ",
+            "phase": "done",
+            "ms": 0.49,
+            "inputs": {
+              "key": "1",
+              "text": "वॉशिंग मशीन से पानी टपक रहा है, मंदिर के पास, सुबह 9 बजे।",
+              "details": {
+                "problem": "वॉशिंग मशीन से पानी टपक रहा है",
+                "landmark": "मंदिर",
+                "slot": "09:00",
+                "language": "Hindi"
+              },
+              "route": "details"
+            },
+            "outputs": {
+              "faq": {}
+            }
+          },
+          {
+            "node": "Decision",
+            "phase": "done",
+            "ms": 0.01,
+            "inputs": {
+              "key": "1",
+              "text": "वॉशिंग मशीन से पानी टपक रहा है, मंदिर के पास, सुबह 9 बजे।",
+              "details": {
+                "problem": "वॉशिंग मशीन से पानी टपक रहा है",
+                "landmark": "मंदिर",
+                "slot": "09:00",
+                "language": "Hindi"
+              },
+              "route": "details",
+              "faq": {}
+            },
+            "outputs": {
+              "status": "confirmed",
+              "reason": "All details verified for the reserved time.",
+              "optout": false
+            }
+          },
+          {
+            "node": "Reserve",
+            "phase": "done",
+            "ms": 3.08,
+            "inputs": {
+              "key": "1",
+              "text": "वॉशिंग मशीन से पानी टपक रहा है, मंदिर के पास, सुबह 9 बजे।",
+              "details": {
+                "problem": "वॉशिंग मशीन से पानी टपक रहा है",
+                "landmark": "मंदिर",
+                "slot": "09:00",
+                "language": "Hindi"
+              },
+              "route": "details",
+              "status": "confirmed",
+              "faq": {}
+            },
+            "outputs": {
+              "customer": 1,
+              "key": "1",
+              "text": "वॉशिंग मशीन से पानी टपक रहा है, मंदिर के पास, सुबह 9 बजे।",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "route": "details",
+              "details": {
+                "problem": "वॉशिंग मशीन से पानी टपक रहा है",
+                "landmark": "मंदिर",
+                "slot": "09:00",
+                "language": "Hindi"
+              },
+              "mode": "LangChain + validation",
+              "faq": {},
+              "status": "confirmed",
+              "reason": "All details verified for the reserved time.",
+              "optout": false,
+              "backfill": null,
+              "handoff": false
+            }
+          },
+          {
+            "node": "Audit",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "वॉशिंग मशीन से पानी टपक रहा है, मंदिर के पास, सुबह 9 बजे।",
+              "details": {
+                "problem": "वॉशिंग मशीन से पानी टपक रहा है",
+                "landmark": "मंदिर",
+                "slot": "09:00",
+                "language": "Hindi"
+              },
+              "route": "details",
+              "status": "confirmed",
+              "faq": {}
+            },
+            "outputs": {
+              "mode": "LangChain + validation"
+            }
+          }
+        ],
+        "optout": false,
+        "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "reason": "All details verified for the reserved time.",
+        "status": "confirmed",
+        "details": {
+          "slot": "09:00",
+          "problem": "वॉशिंग मशीन से पानी टपक रहा है",
+          "landmark": "मंदिर",
+          "language": "Hindi"
+        },
+        "handoff": false,
+        "backfill": null,
+        "customer": 1,
+        "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+        "transcript": [
+          "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "1",
+          "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+          "वॉशिंग मशीन से पानी टपक रहा है, मंदिर के पास, सुबह 9 बजे।",
+          "Your original time is confirmed."
+        ],
+        "synced": true
+      },
+      {
+        "faq": {},
+        "key": "1",
+        "mode": "LangChain + validation",
+        "path": [
+          "Calling",
+          "Details",
+          "FAQ",
+          "Decision",
+          "Reserve"
+        ],
+        "text": "My fridge is not cooling, near Rose Park, 9 am.",
+        "event": "7bdfa6ef-922e-4a87-ac51-9f53cbd31ceb",
+        "route": "details",
+        "shift": "94527667-9a7e-4fd4-8a49-10154e5d793d",
+        "spans": [
+          {
+            "node": "Calling",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "My fridge is not cooling, near Rose Park, 9 am."
+            },
+            "outputs": {
+              "route": "details",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+            }
+          },
+          {
+            "node": "Details",
+            "phase": "done",
+            "ms": 299.45,
+            "inputs": {
+              "key": "1",
+              "text": "My fridge is not cooling, near Rose Park, 9 am.",
+              "route": "details"
+            },
+            "outputs": {
+              "details": {
+                "problem": "My fridge is not cooling",
+                "landmark": "Rose Park",
+                "slot": "09:00",
+                "language": "English"
+              },
+              "mode": "LangChain + validation"
+            }
+          },
+          {
+            "node": "FAQ",
+            "phase": "done",
+            "ms": 0.45,
+            "inputs": {
+              "key": "1",
+              "text": "My fridge is not cooling, near Rose Park, 9 am.",
+              "details": {
+                "problem": "My fridge is not cooling",
+                "landmark": "Rose Park",
+                "slot": "09:00",
+                "language": "English"
+              },
+              "route": "details"
+            },
+            "outputs": {
+              "faq": {}
+            }
+          },
+          {
+            "node": "Decision",
+            "phase": "done",
+            "ms": 0.47,
+            "inputs": {
+              "key": "1",
+              "text": "My fridge is not cooling, near Rose Park, 9 am.",
+              "details": {
+                "problem": "My fridge is not cooling",
+                "landmark": "Rose Park",
+                "slot": "09:00",
+                "language": "English"
+              },
+              "route": "details",
+              "faq": {}
+            },
+            "outputs": {
+              "status": "confirmed",
+              "reason": "All details verified for the reserved time.",
+              "optout": false
+            }
+          },
+          {
+            "node": "Reserve",
+            "phase": "done",
+            "ms": 2.68,
+            "inputs": {
+              "key": "1",
+              "text": "My fridge is not cooling, near Rose Park, 9 am.",
+              "details": {
+                "problem": "My fridge is not cooling",
+                "landmark": "Rose Park",
+                "slot": "09:00",
+                "language": "English"
+              },
+              "route": "details",
+              "status": "confirmed",
+              "faq": {}
+            },
+            "outputs": {
+              "customer": 0,
+              "key": "1",
+              "text": "My fridge is not cooling, near Rose Park, 9 am.",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "route": "details",
+              "details": {
+                "problem": "My fridge is not cooling",
+                "landmark": "Rose Park",
+                "slot": "09:00",
+                "language": "English"
+              },
+              "mode": "LangChain + validation",
+              "faq": {},
+              "status": "confirmed",
+              "reason": "All details verified for the reserved time.",
+              "optout": false,
+              "backfill": null,
+              "handoff": false
+            }
+          },
+          {
+            "node": "Audit",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "My fridge is not cooling, near Rose Park, 9 am.",
+              "details": {
+                "problem": "My fridge is not cooling",
+                "landmark": "Rose Park",
+                "slot": "09:00",
+                "language": "English"
+              },
+              "route": "details",
+              "status": "confirmed",
+              "faq": {}
+            },
+            "outputs": {
+              "mode": "LangChain + validation"
+            }
+          }
+        ],
+        "optout": false,
+        "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "reason": "All details verified for the reserved time.",
+        "status": "confirmed",
+        "details": {
+          "slot": "09:00",
+          "problem": "My fridge is not cooling",
+          "landmark": "Rose Park",
+          "language": "English"
+        },
+        "handoff": false,
+        "backfill": null,
+        "customer": 0,
+        "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+        "transcript": [
+          "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "1",
+          "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+          "My fridge is not cooling, near Rose Park, 9 am.",
+          "Your original time is confirmed."
+        ],
+        "synced": true
+      }
+    ],
+    "techs": [
+      "Kabir Rao",
+      "Isha Singh",
+      "Rohan Das"
+    ],
+    "zones": [
+      "Aundh",
+      "Kothrud",
+      "Camp",
+      "Baner",
+      "Shivajinagar",
+      "Hadapsar",
+      "Deccan",
+      "Wakad",
+      "Kharadi",
+      "Pashan",
+      "Yerawada",
+      "Karve Nagar",
+      "Swargate",
+      "Viman Nagar"
+    ],
+    "points": [
+      [
+        18.56,
+        73.81
+      ],
+      [
+        18.51,
+        73.8
+      ],
+      [
+        18.51,
+        73.88
+      ],
+      [
+        18.56,
+        73.78
+      ],
+      [
+        18.53,
+        73.85
+      ],
+      [
+        18.5,
+        73.93
+      ],
+      [
+        18.516,
+        73.84
+      ],
+      [
+        18.6,
+        73.76
+      ],
+      [
+        18.55,
+        73.95
+      ],
+      [
+        18.54,
+        73.79
+      ],
+      [
+        18.55,
+        73.89
+      ],
+      [
+        18.49,
+        73.81
+      ],
+      [
+        18.5,
+        73.86
+      ],
+      [
+        18.57,
+        73.91
+      ]
+    ],
+    "times": [
+      "09:00",
+      "11:00",
+      "14:00",
+      "16:00"
+    ]
+  },
+  "db": {
+    "query": "SELECT t.name AS technician, d.service_day,\n       (ARRAY['09:00','11:00','14:00','16:00'])[s.slot+1] AS starts,\n       c.name AS customer, c.appliance, v.status\nFROM schedule s\nJOIN shifts d ON d.id=s.shift\nJOIN visits v USING (shift, customer)\nJOIN customers c ON c.id=s.customer\nJOIN technicians t ON t.id=s.tech\nWHERE s.shift=%s AND d.service_day=(now() AT TIME ZONE 'Asia/Kolkata')::date + 1\nORDER BY t.id, s.slot;\n",
+    "rows": [
+      {
+        "technician": "Kabir Rao",
+        "service_day": "2026-12-29",
+        "starts": "09:00",
+        "customer": "Anaya Shah",
+        "appliance": "Fridge",
+        "status": "confirmed"
+      },
+      {
+        "technician": "Kabir Rao",
+        "service_day": "2026-12-29",
+        "starts": "11:00",
+        "customer": "Arjun Sen",
+        "appliance": "Oven",
+        "status": "urgent"
+      },
+      {
+        "technician": "Kabir Rao",
+        "service_day": "2026-12-29",
+        "starts": "14:00",
+        "customer": "Jay Bose",
+        "appliance": "Fridge",
+        "status": "backfill"
+      },
+      {
+        "technician": "Kabir Rao",
+        "service_day": "2026-12-29",
+        "starts": "16:00",
+        "customer": "Om Patil",
+        "appliance": "Oven",
+        "status": "confirmed"
+      },
+      {
+        "technician": "Isha Singh",
+        "service_day": "2026-12-29",
+        "starts": "09:00",
+        "customer": "Dev Nair",
+        "appliance": "Washer",
+        "status": "confirmed"
+      },
+      {
+        "technician": "Isha Singh",
+        "service_day": "2026-12-29",
+        "starts": "11:00",
+        "customer": "Tara Roy",
+        "appliance": "Fridge",
+        "status": "confirmed"
+      },
+      {
+        "technician": "Isha Singh",
+        "service_day": "2026-12-29",
+        "starts": "14:00",
+        "customer": "Aman Ali",
+        "appliance": "Fridge",
+        "status": "confirmed"
+      },
+      {
+        "technician": "Rohan Das",
+        "service_day": "2026-12-29",
+        "starts": "09:00",
+        "customer": "Kavya Soni",
+        "appliance": "AC",
+        "status": "backfill"
+      },
+      {
+        "technician": "Rohan Das",
+        "service_day": "2026-12-29",
+        "starts": "11:00",
+        "customer": "Neil Jain",
+        "appliance": "AC",
+        "status": "confirmed"
+      },
+      {
+        "technician": "Rohan Das",
+        "service_day": "2026-12-29",
+        "starts": "14:00",
+        "customer": "Sara Paul",
+        "appliance": "AC",
+        "status": "retry"
+      },
+      {
+        "technician": "Rohan Das",
+        "service_day": "2026-12-29",
+        "starts": "16:00",
+        "customer": "Riya Dev",
+        "appliance": "Washer",
+        "status": "moved"
+      }
+    ],
+    "selection": {
+      "shift": "94527667-9a7e-4fd4-8a49-10154e5d793d",
+      "handoff": true
+    },
+    "document": {
+      "_id": "7bdfa6ef-922e-4a87-ac51-9f53cbd31ceb",
+      "faq": {},
+      "key": "1",
+      "mode": "LangChain + validation",
+      "path": [
+        "Calling",
+        "Details",
+        "FAQ",
+        "Decision",
+        "Reserve"
+      ],
+      "text": "My fridge is not cooling, near Rose Park, 9 am.",
+      "event": "7bdfa6ef-922e-4a87-ac51-9f53cbd31ceb",
+      "route": "details",
+      "shift": "94527667-9a7e-4fd4-8a49-10154e5d793d",
+      "spans": [
+        {
+          "ms": 0.0,
+          "node": "Calling",
+          "phase": "done",
+          "inputs": {
+            "key": "1",
+            "text": "My fridge is not cooling, near Rose Park, 9 am."
+          },
+          "outputs": {
+            "route": "details",
+            "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+            "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?"
+          }
+        },
+        {
+          "ms": 299.45,
+          "node": "Details",
+          "phase": "done",
+          "inputs": {
+            "key": "1",
+            "text": "My fridge is not cooling, near Rose Park, 9 am.",
+            "route": "details"
+          },
+          "outputs": {
+            "mode": "LangChain + validation",
+            "details": {
+              "slot": "09:00",
+              "problem": "My fridge is not cooling",
+              "landmark": "Rose Park",
+              "language": "English"
+            }
+          }
+        },
+        {
+          "ms": 0.45,
+          "node": "FAQ",
+          "phase": "done",
+          "inputs": {
+            "key": "1",
+            "text": "My fridge is not cooling, near Rose Park, 9 am.",
+            "route": "details",
+            "details": {
+              "slot": "09:00",
+              "problem": "My fridge is not cooling",
+              "landmark": "Rose Park",
+              "language": "English"
+            }
+          },
+          "outputs": {
+            "faq": {}
+          }
+        },
+        {
+          "ms": 0.47,
+          "node": "Decision",
+          "phase": "done",
+          "inputs": {
+            "faq": {},
+            "key": "1",
+            "text": "My fridge is not cooling, near Rose Park, 9 am.",
+            "route": "details",
+            "details": {
+              "slot": "09:00",
+              "problem": "My fridge is not cooling",
+              "landmark": "Rose Park",
+              "language": "English"
+            }
+          },
+          "outputs": {
+            "optout": false,
+            "reason": "All details verified for the reserved time.",
+            "status": "confirmed"
+          }
+        }
+      ],
+      "optout": false,
+      "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+      "reason": "All details verified for the reserved time.",
+      "status": "confirmed",
+      "details": {
+        "slot": "09:00",
+        "problem": "My fridge is not cooling",
+        "landmark": "Rose Park",
+        "language": "English"
+      },
+      "handoff": false,
+      "backfill": null,
+      "customer": 0,
+      "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+        "My fridge is not cooling, near Rose Park, 9 am.",
+        "Your original time is confirmed."
+      ]
+    },
+    "history": [
+      {
+        "_id": "60b088f2-e123-425a-92b2-2b29e5fcf576",
+        "faq": {},
+        "key": "1",
+        "mode": "LangChain + validation",
+        "path": [
+          "Calling",
+          "Details",
+          "FAQ",
+          "Decision",
+          "Reserve"
+        ],
+        "text": "Burning smell from my oven, near Lake Road, 11 am.",
+        "event": "60b088f2-e123-425a-92b2-2b29e5fcf576",
+        "route": "details",
+        "shift": "94527667-9a7e-4fd4-8a49-10154e5d793d",
+        "spans": [
+          {
+            "ms": 0.0,
+            "node": "Calling",
+            "phase": "done",
+            "inputs": {
+              "key": "1",
+              "text": "Burning smell from my oven, near Lake Road, 11 am."
+            },
+            "outputs": {
+              "route": "details",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?"
+            }
+          },
+          {
+            "ms": 236.06,
+            "node": "Details",
+            "phase": "done",
+            "inputs": {
+              "key": "1",
+              "text": "Burning smell from my oven, near Lake Road, 11 am.",
+              "route": "details"
+            },
+            "outputs": {
+              "mode": "LangChain + validation",
+              "details": {
+                "slot": "11:00",
+                "problem": "Burning smell from my oven",
+                "landmark": "Lake Road",
+                "language": "English"
+              }
+            }
+          },
+          {
+            "ms": 0.44,
+            "node": "FAQ",
+            "phase": "done",
+            "inputs": {
+              "key": "1",
+              "text": "Burning smell from my oven, near Lake Road, 11 am.",
+              "route": "details",
+              "details": {
+                "slot": "11:00",
+                "problem": "Burning smell from my oven",
+                "landmark": "Lake Road",
+                "language": "English"
+              }
+            },
+            "outputs": {
+              "faq": {}
+            }
+          },
+          {
+            "ms": 0.01,
+            "node": "Decision",
+            "phase": "done",
+            "inputs": {
+              "faq": {},
+              "key": "1",
+              "text": "Burning smell from my oven, near Lake Road, 11 am.",
+              "route": "details",
+              "details": {
+                "slot": "11:00",
+                "problem": "Burning smell from my oven",
+                "landmark": "Lake Road",
+                "language": "English"
+              }
+            },
+            "outputs": {
+              "optout": false,
+              "reason": "Safety risk. Escalate immediately and suspend routine dispatch.",
+              "status": "urgent"
+            }
+          }
+        ],
+        "optout": false,
+        "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "reason": "Safety risk. Escalate immediately and suspend routine dispatch.",
+        "status": "urgent",
+        "details": {
+          "slot": "11:00",
+          "problem": "Burning smell from my oven",
+          "landmark": "Lake Road",
+          "language": "English"
+        },
+        "handoff": true,
+        "backfill": null,
+        "customer": 3,
+        "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+        "transcript": [
+          "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "1",
+          "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+          "Burning smell from my oven, near Lake Road, 11 am.",
+          "I am flagging this for immediate human attention."
+        ]
+      }
+    ],
+    "synced": true
+  },
+  "cases": [
+    {
+      "title": "Wrong key",
+      "expected": "retry",
+      "result": {
+        "shift": "21173f48-7b0f-4ba1-b38c-b8ecc899e54b",
+        "customer": 0,
+        "key": "7",
+        "text": "",
+        "event": "00a9a2b5-7010-4932-a4e4-99a102843a64",
+        "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "response": "That key isn't valid. Please choose 1, 2 or 3.",
+        "route": "invalid",
+        "mode": "Keypad",
+        "status": "retry",
+        "reason": "Invalid keypad input. Retry once and retain the slot.",
+        "optout": false,
+        "handoff": false,
+        "backfill": null,
+        "path": [
+          "Calling",
+          "Decision",
+          "Reserve",
+          "Audit"
+        ],
+        "transcript": [
+          "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "7",
+          "That key isn't valid. Please choose 1, 2 or 3.",
+          "No booking change."
+        ],
+        "fault": false,
+        "timeout": false,
+        "spans": [
+          {
+            "node": "Calling",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "7",
+              "text": ""
+            },
+            "outputs": {
+              "route": "invalid",
+              "response": "That key isn't valid. Please choose 1, 2 or 3.",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+            }
+          },
+          {
+            "node": "Decision",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "7",
+              "text": "",
+              "route": "invalid"
+            },
+            "outputs": {
+              "status": "retry",
+              "reason": "Invalid keypad input. Retry once and retain the slot.",
+              "optout": false
+            }
+          },
+          {
+            "node": "Reserve",
+            "phase": "done",
+            "ms": 1.56,
+            "inputs": {
+              "key": "7",
+              "text": "",
+              "route": "invalid",
+              "status": "retry"
+            },
+            "outputs": {
+              "customer": 0,
+              "key": "7",
+              "text": "",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "response": "That key isn't valid. Please choose 1, 2 or 3.",
+              "route": "invalid",
+              "status": "retry",
+              "reason": "Invalid keypad input. Retry once and retain the slot.",
+              "optout": false,
+              "fault": false,
+              "timeout": false,
+              "backfill": null,
+              "handoff": false
+            }
+          },
+          {
+            "node": "Audit",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "7",
+              "text": "",
+              "route": "invalid",
+              "status": "retry"
+            },
+            "outputs": {
+              "mode": "Keypad"
+            }
+          }
+        ],
+        "synced": true,
+        "passed": true
+      }
+    },
+    {
+      "title": "No answer",
+      "expected": "retry",
+      "result": {
+        "shift": "abab8345-1716-456a-865a-ee6ef66d5873",
+        "customer": 0,
+        "key": "",
+        "text": "",
+        "event": "cf769a49-85dc-4bc8-8688-6ff6638e6802",
+        "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "response": "No answer. Hold the slot for a retry.",
+        "route": "retry",
+        "mode": "Keypad",
+        "status": "retry",
+        "reason": "No answer. Retry once and retain the slot.",
+        "optout": false,
+        "handoff": false,
+        "backfill": null,
+        "path": [
+          "Calling",
+          "Decision",
+          "Reserve",
+          "Audit"
+        ],
+        "transcript": [
+          "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "No answer",
+          "No answer. Hold the slot for a retry.",
+          "No booking change."
+        ],
+        "fault": false,
+        "timeout": false,
+        "spans": [
+          {
+            "node": "Calling",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "",
+              "text": ""
+            },
+            "outputs": {
+              "route": "retry",
+              "response": "No answer. Hold the slot for a retry.",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+            }
+          },
+          {
+            "node": "Decision",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "",
+              "text": "",
+              "route": "retry"
+            },
+            "outputs": {
+              "status": "retry",
+              "reason": "No answer. Retry once and retain the slot.",
+              "optout": false
+            }
+          },
+          {
+            "node": "Reserve",
+            "phase": "done",
+            "ms": 1.6,
+            "inputs": {
+              "key": "",
+              "text": "",
+              "route": "retry",
+              "status": "retry"
+            },
+            "outputs": {
+              "customer": 0,
+              "key": "",
+              "text": "",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "response": "No answer. Hold the slot for a retry.",
+              "route": "retry",
+              "status": "retry",
+              "reason": "No answer. Retry once and retain the slot.",
+              "optout": false,
+              "fault": false,
+              "timeout": false,
+              "backfill": null,
+              "handoff": false
+            }
+          },
+          {
+            "node": "Audit",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "",
+              "text": "",
+              "route": "retry",
+              "status": "retry"
+            },
+            "outputs": {
+              "mode": "Keypad"
+            }
+          }
+        ],
+        "synced": true,
+        "passed": true
+      }
+    },
+    {
+      "title": "Changed mind",
+      "expected": "review",
+      "result": {
+        "shift": "240e4a3f-06bc-431e-99c9-7a9a4ed4042f",
+        "customer": 0,
+        "key": "1",
+        "text": "Actually, I will not be home",
+        "event": "8777a43a-5d04-47b9-a8c7-9b0183d939da",
+        "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+        "route": "details",
+        "details": {
+          "problem": "I will not be home",
+          "landmark": null,
+          "slot": null,
+          "language": "English"
+        },
+        "mode": "Rules after OutputParserException",
+        "faq": {},
+        "status": "review",
+        "reason": "Conflicting intent. Verify attendance before releasing the slot.",
+        "optout": false,
+        "handoff": true,
+        "backfill": null,
+        "path": [
+          "Calling",
+          "Details",
+          "FAQ",
+          "Decision",
+          "Reserve",
+          "Human desk",
+          "Audit"
+        ],
+        "transcript": [
+          "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "1",
+          "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+          "Actually, I will not be home",
+          "A colleague will clarify this before dispatch."
+        ],
+        "fault": false,
+        "timeout": false,
+        "spans": [
+          {
+            "node": "Calling",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "Actually, I will not be home"
+            },
+            "outputs": {
+              "route": "details",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+            }
+          },
+          {
+            "node": "Details",
+            "phase": "done",
+            "ms": 283.53,
+            "inputs": {
+              "key": "1",
+              "text": "Actually, I will not be home",
+              "route": "details"
+            },
+            "outputs": {
+              "details": {
+                "problem": "I will not be home",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "mode": "Rules after OutputParserException"
+            }
+          },
+          {
+            "node": "FAQ",
+            "phase": "done",
+            "ms": 0.4,
+            "inputs": {
+              "key": "1",
+              "text": "Actually, I will not be home",
+              "details": {
+                "problem": "I will not be home",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details"
+            },
+            "outputs": {
+              "faq": {}
+            }
+          },
+          {
+            "node": "Decision",
+            "phase": "done",
+            "ms": 0.01,
+            "inputs": {
+              "key": "1",
+              "text": "Actually, I will not be home",
+              "details": {
+                "problem": "I will not be home",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "faq": {}
+            },
+            "outputs": {
+              "status": "review",
+              "reason": "Conflicting intent. Verify attendance before releasing the slot.",
+              "optout": false
+            }
+          },
+          {
+            "node": "Reserve",
+            "phase": "done",
+            "ms": 2.46,
+            "inputs": {
+              "key": "1",
+              "text": "Actually, I will not be home",
+              "details": {
+                "problem": "I will not be home",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "status": "review",
+              "faq": {}
+            },
+            "outputs": {
+              "customer": 0,
+              "key": "1",
+              "text": "Actually, I will not be home",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "route": "details",
+              "details": {
+                "problem": "I will not be home",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "mode": "Rules after OutputParserException",
+              "faq": {},
+              "status": "review",
+              "reason": "Conflicting intent. Verify attendance before releasing the slot.",
+              "optout": false,
+              "fault": false,
+              "timeout": false,
+              "backfill": null,
+              "handoff": true
+            }
+          },
+          {
+            "node": "Human",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "Actually, I will not be home",
+              "details": {
+                "problem": "I will not be home",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "status": "review",
+              "faq": {}
+            },
+            "outputs": {}
+          },
+          {
+            "node": "Audit",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "Actually, I will not be home",
+              "details": {
+                "problem": "I will not be home",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "status": "review",
+              "faq": {}
+            },
+            "outputs": {
+              "mode": "Rules after OutputParserException"
+            }
+          }
+        ],
+        "synced": true,
+        "passed": true
+      }
+    },
+    {
+      "title": "Vague timing",
+      "expected": "review",
+      "result": {
+        "shift": "9e9bd509-12c0-4dc5-b8c8-95f317af898d",
+        "customer": 0,
+        "key": "3",
+        "text": "Come sometime after lunch, maybe",
+        "event": "1ef0c446-b7f3-4bd1-b671-5602dd8fb4ce",
+        "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "response": "Let's find a different time. What is the appliance problem, nearest landmark and preferred time?",
+        "route": "details",
+        "details": {
+          "problem": null,
+          "landmark": null,
+          "slot": null,
+          "language": "English"
+        },
+        "mode": "Rules after OutputParserException",
+        "faq": {},
+        "status": "review",
+        "reason": "Unclear time. Request one exact window for tomorrow.",
+        "optout": false,
+        "handoff": true,
+        "backfill": null,
+        "path": [
+          "Calling",
+          "Details",
+          "FAQ",
+          "Decision",
+          "Reserve",
+          "Human desk",
+          "Audit"
+        ],
+        "transcript": [
+          "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "3",
+          "Let's find a different time. What is the appliance problem, nearest landmark and preferred time?",
+          "Come sometime after lunch, maybe",
+          "A colleague will clarify this before dispatch."
+        ],
+        "fault": false,
+        "timeout": false,
+        "spans": [
+          {
+            "node": "Calling",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "3",
+              "text": "Come sometime after lunch, maybe"
+            },
+            "outputs": {
+              "route": "details",
+              "response": "Let's find a different time. What is the appliance problem, nearest landmark and preferred time?",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+            }
+          },
+          {
+            "node": "Details",
+            "phase": "done",
+            "ms": 282.46,
+            "inputs": {
+              "key": "3",
+              "text": "Come sometime after lunch, maybe",
+              "route": "details"
+            },
+            "outputs": {
+              "details": {
+                "problem": null,
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "mode": "Rules after OutputParserException"
+            }
+          },
+          {
+            "node": "FAQ",
+            "phase": "done",
+            "ms": 0.35,
+            "inputs": {
+              "key": "3",
+              "text": "Come sometime after lunch, maybe",
+              "details": {
+                "problem": null,
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details"
+            },
+            "outputs": {
+              "faq": {}
+            }
+          },
+          {
+            "node": "Decision",
+            "phase": "done",
+            "ms": 0.01,
+            "inputs": {
+              "key": "3",
+              "text": "Come sometime after lunch, maybe",
+              "details": {
+                "problem": null,
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "faq": {}
+            },
+            "outputs": {
+              "status": "review",
+              "reason": "Unclear time. Request one exact window for tomorrow.",
+              "optout": false
+            }
+          },
+          {
+            "node": "Reserve",
+            "phase": "done",
+            "ms": 2.46,
+            "inputs": {
+              "key": "3",
+              "text": "Come sometime after lunch, maybe",
+              "details": {
+                "problem": null,
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "status": "review",
+              "faq": {}
+            },
+            "outputs": {
+              "customer": 0,
+              "key": "3",
+              "text": "Come sometime after lunch, maybe",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "response": "Let's find a different time. What is the appliance problem, nearest landmark and preferred time?",
+              "route": "details",
+              "details": {
+                "problem": null,
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "mode": "Rules after OutputParserException",
+              "faq": {},
+              "status": "review",
+              "reason": "Unclear time. Request one exact window for tomorrow.",
+              "optout": false,
+              "fault": false,
+              "timeout": false,
+              "backfill": null,
+              "handoff": true
+            }
+          },
+          {
+            "node": "Human",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "3",
+              "text": "Come sometime after lunch, maybe",
+              "details": {
+                "problem": null,
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "status": "review",
+              "faq": {}
+            },
+            "outputs": {}
+          },
+          {
+            "node": "Audit",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "3",
+              "text": "Come sometime after lunch, maybe",
+              "details": {
+                "problem": null,
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "status": "review",
+              "faq": {}
+            },
+            "outputs": {
+              "mode": "Rules after OutputParserException"
+            }
+          }
+        ],
+        "synced": true,
+        "passed": true
+      }
+    },
+    {
+      "title": "Full slot",
+      "expected": "review",
+      "result": {
+        "shift": "50f0c9f0-09e8-48d7-b092-f1bef186effa",
+        "customer": 0,
+        "key": "3",
+        "text": "Fridge leaking, near Green Park, 11 am.",
+        "event": "6fe92d8d-da31-4476-920d-3656dafb028a",
+        "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "response": "Let's find a different time. What is the appliance problem, nearest landmark and preferred time?",
+        "route": "details",
+        "details": {
+          "problem": "Fridge leaking",
+          "landmark": "Green Park",
+          "slot": "11:00",
+          "language": "English"
+        },
+        "mode": "LangChain + validation",
+        "faq": {},
+        "status": "review",
+        "reason": "Requested slot is full. Keep original hold and offer alternatives.",
+        "optout": false,
+        "handoff": true,
+        "backfill": null,
+        "path": [
+          "Calling",
+          "Details",
+          "FAQ",
+          "Decision",
+          "Reserve",
+          "Human desk",
+          "Audit"
+        ],
+        "transcript": [
+          "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "3",
+          "Let's find a different time. What is the appliance problem, nearest landmark and preferred time?",
+          "Fridge leaking, near Green Park, 11 am.",
+          "A colleague will clarify this before dispatch."
+        ],
+        "fault": false,
+        "candidates": [],
+        "timeout": false,
+        "spans": [
+          {
+            "node": "Calling",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "3",
+              "text": "Fridge leaking, near Green Park, 11 am."
+            },
+            "outputs": {
+              "route": "details",
+              "response": "Let's find a different time. What is the appliance problem, nearest landmark and preferred time?",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+            }
+          },
+          {
+            "node": "Details",
+            "phase": "done",
+            "ms": 230.8,
+            "inputs": {
+              "key": "3",
+              "text": "Fridge leaking, near Green Park, 11 am.",
+              "route": "details"
+            },
+            "outputs": {
+              "details": {
+                "problem": "Fridge leaking",
+                "landmark": "Green Park",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "mode": "LangChain + validation"
+            }
+          },
+          {
+            "node": "FAQ",
+            "phase": "done",
+            "ms": 0.35,
+            "inputs": {
+              "key": "3",
+              "text": "Fridge leaking, near Green Park, 11 am.",
+              "details": {
+                "problem": "Fridge leaking",
+                "landmark": "Green Park",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "route": "details"
+            },
+            "outputs": {
+              "faq": {}
+            }
+          },
+          {
+            "node": "Decision",
+            "phase": "done",
+            "ms": 0.01,
+            "inputs": {
+              "key": "3",
+              "text": "Fridge leaking, near Green Park, 11 am.",
+              "details": {
+                "problem": "Fridge leaking",
+                "landmark": "Green Park",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "route": "details",
+              "faq": {}
+            },
+            "outputs": {
+              "status": "confirmed",
+              "reason": "All details verified for the reserved time.",
+              "optout": false
+            }
+          },
+          {
+            "node": "Reserve",
+            "phase": "done",
+            "ms": 2.56,
+            "inputs": {
+              "key": "3",
+              "text": "Fridge leaking, near Green Park, 11 am.",
+              "details": {
+                "problem": "Fridge leaking",
+                "landmark": "Green Park",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "route": "details",
+              "status": "confirmed",
+              "faq": {}
+            },
+            "outputs": {
+              "customer": 0,
+              "key": "3",
+              "text": "Fridge leaking, near Green Park, 11 am.",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "response": "Let's find a different time. What is the appliance problem, nearest landmark and preferred time?",
+              "route": "details",
+              "details": {
+                "problem": "Fridge leaking",
+                "landmark": "Green Park",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "mode": "LangChain + validation",
+              "faq": {},
+              "status": "review",
+              "reason": "Requested slot is full. Keep original hold and offer alternatives.",
+              "optout": false,
+              "fault": false,
+              "timeout": false,
+              "candidates": [],
+              "backfill": null,
+              "handoff": true
+            }
+          },
+          {
+            "node": "Human",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "3",
+              "text": "Fridge leaking, near Green Park, 11 am.",
+              "details": {
+                "problem": "Fridge leaking",
+                "landmark": "Green Park",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "route": "details",
+              "status": "review",
+              "faq": {}
+            },
+            "outputs": {}
+          },
+          {
+            "node": "Audit",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "3",
+              "text": "Fridge leaking, near Green Park, 11 am.",
+              "details": {
+                "problem": "Fridge leaking",
+                "landmark": "Green Park",
+                "slot": "11:00",
+                "language": "English"
+              },
+              "route": "details",
+              "status": "review",
+              "faq": {}
+            },
+            "outputs": {
+              "mode": "LangChain + validation"
+            }
+          }
+        ],
+        "synced": true,
+        "passed": true
+      }
+    },
+    {
+      "title": "Safety alert",
+      "expected": "urgent",
+      "result": {
+        "shift": "d9e0c2ea-74c5-4de3-af20-64ce70200b45",
+        "customer": 0,
+        "key": "1",
+        "text": "There is a burning smell from the appliance",
+        "event": "bb109d51-f0d4-4614-900d-ebdd87e49608",
+        "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+        "route": "details",
+        "details": {
+          "problem": "There is a burning smell from the appliance",
+          "landmark": null,
+          "slot": null,
+          "language": "English"
+        },
+        "mode": "LangChain + validation · explicit time parser",
+        "faq": {},
+        "status": "urgent",
+        "reason": "Safety risk. Escalate immediately and suspend routine dispatch.",
+        "optout": false,
+        "handoff": true,
+        "backfill": null,
+        "path": [
+          "Calling",
+          "Details",
+          "FAQ",
+          "Decision",
+          "Reserve",
+          "Human desk",
+          "Audit"
+        ],
+        "transcript": [
+          "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "1",
+          "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+          "There is a burning smell from the appliance",
+          "I am flagging this for immediate human attention."
+        ],
+        "fault": false,
+        "timeout": false,
+        "spans": [
+          {
+            "node": "Calling",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "There is a burning smell from the appliance"
+            },
+            "outputs": {
+              "route": "details",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+            }
+          },
+          {
+            "node": "Details",
+            "phase": "done",
+            "ms": 279.35,
+            "inputs": {
+              "key": "1",
+              "text": "There is a burning smell from the appliance",
+              "route": "details"
+            },
+            "outputs": {
+              "details": {
+                "problem": "There is a burning smell from the appliance",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "mode": "LangChain + validation · explicit time parser"
+            }
+          },
+          {
+            "node": "FAQ",
+            "phase": "done",
+            "ms": 0.35,
+            "inputs": {
+              "key": "1",
+              "text": "There is a burning smell from the appliance",
+              "details": {
+                "problem": "There is a burning smell from the appliance",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details"
+            },
+            "outputs": {
+              "faq": {}
+            }
+          },
+          {
+            "node": "Decision",
+            "phase": "done",
+            "ms": 0.01,
+            "inputs": {
+              "key": "1",
+              "text": "There is a burning smell from the appliance",
+              "details": {
+                "problem": "There is a burning smell from the appliance",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "faq": {}
+            },
+            "outputs": {
+              "status": "urgent",
+              "reason": "Safety risk. Escalate immediately and suspend routine dispatch.",
+              "optout": false
+            }
+          },
+          {
+            "node": "Reserve",
+            "phase": "done",
+            "ms": 2.4,
+            "inputs": {
+              "key": "1",
+              "text": "There is a burning smell from the appliance",
+              "details": {
+                "problem": "There is a burning smell from the appliance",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "status": "urgent",
+              "faq": {}
+            },
+            "outputs": {
+              "customer": 0,
+              "key": "1",
+              "text": "There is a burning smell from the appliance",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "route": "details",
+              "details": {
+                "problem": "There is a burning smell from the appliance",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "mode": "LangChain + validation · explicit time parser",
+              "faq": {},
+              "status": "urgent",
+              "reason": "Safety risk. Escalate immediately and suspend routine dispatch.",
+              "optout": false,
+              "fault": false,
+              "timeout": false,
+              "backfill": null,
+              "handoff": true
+            }
+          },
+          {
+            "node": "Human",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "There is a burning smell from the appliance",
+              "details": {
+                "problem": "There is a burning smell from the appliance",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "status": "urgent",
+              "faq": {}
+            },
+            "outputs": {}
+          },
+          {
+            "node": "Audit",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "There is a burning smell from the appliance",
+              "details": {
+                "problem": "There is a burning smell from the appliance",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "status": "urgent",
+              "faq": {}
+            },
+            "outputs": {
+              "mode": "LangChain + validation · explicit time parser"
+            }
+          }
+        ],
+        "synced": true,
+        "passed": true
+      }
+    },
+    {
+      "title": "Unknown price",
+      "expected": "review",
+      "result": {
+        "shift": "79a7f305-43be-4917-b8c9-a95030b8e5bc",
+        "customer": 0,
+        "key": "1",
+        "text": "How much will the repair cost?",
+        "event": "ca5cd8f0-2a65-4111-be90-f6de1d1ae765",
+        "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+        "route": "details",
+        "details": {
+          "problem": null,
+          "landmark": null,
+          "slot": null,
+          "language": "English"
+        },
+        "mode": "Rules after OutputParserException",
+        "faq": {},
+        "status": "review",
+        "reason": "No verified answer in the FAQ. Refer the question to a human.",
+        "optout": false,
+        "handoff": true,
+        "backfill": null,
+        "path": [
+          "Calling",
+          "Details",
+          "FAQ",
+          "Decision",
+          "Reserve",
+          "Human desk",
+          "Audit"
+        ],
+        "transcript": [
+          "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "1",
+          "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+          "How much will the repair cost?",
+          "I do not have a verified answer. A colleague will help."
+        ],
+        "fault": false,
+        "timeout": false,
+        "spans": [
+          {
+            "node": "Calling",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "How much will the repair cost?"
+            },
+            "outputs": {
+              "route": "details",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+            }
+          },
+          {
+            "node": "Details",
+            "phase": "done",
+            "ms": 220.89,
+            "inputs": {
+              "key": "1",
+              "text": "How much will the repair cost?",
+              "route": "details"
+            },
+            "outputs": {
+              "details": {
+                "problem": null,
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "mode": "Rules after OutputParserException"
+            }
+          },
+          {
+            "node": "FAQ",
+            "phase": "done",
+            "ms": 0.34,
+            "inputs": {
+              "key": "1",
+              "text": "How much will the repair cost?",
+              "details": {
+                "problem": null,
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details"
+            },
+            "outputs": {
+              "faq": {}
+            }
+          },
+          {
+            "node": "Decision",
+            "phase": "done",
+            "ms": 0.01,
+            "inputs": {
+              "key": "1",
+              "text": "How much will the repair cost?",
+              "details": {
+                "problem": null,
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "faq": {}
+            },
+            "outputs": {
+              "status": "review",
+              "reason": "No verified answer in the FAQ. Refer the question to a human.",
+              "optout": false
+            }
+          },
+          {
+            "node": "Reserve",
+            "phase": "done",
+            "ms": 2.32,
+            "inputs": {
+              "key": "1",
+              "text": "How much will the repair cost?",
+              "details": {
+                "problem": null,
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "status": "review",
+              "faq": {}
+            },
+            "outputs": {
+              "customer": 0,
+              "key": "1",
+              "text": "How much will the repair cost?",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "route": "details",
+              "details": {
+                "problem": null,
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "mode": "Rules after OutputParserException",
+              "faq": {},
+              "status": "review",
+              "reason": "No verified answer in the FAQ. Refer the question to a human.",
+              "optout": false,
+              "fault": false,
+              "timeout": false,
+              "backfill": null,
+              "handoff": true
+            }
+          },
+          {
+            "node": "Human",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "How much will the repair cost?",
+              "details": {
+                "problem": null,
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "status": "review",
+              "faq": {}
+            },
+            "outputs": {}
+          },
+          {
+            "node": "Audit",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "How much will the repair cost?",
+              "details": {
+                "problem": null,
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "status": "review",
+              "faq": {}
+            },
+            "outputs": {
+              "mode": "Rules after OutputParserException"
+            }
+          }
+        ],
+        "synced": true,
+        "passed": true
+      }
+    },
+    {
+      "title": "Opt out",
+      "expected": "blocked",
+      "result": {
+        "shift": "4c235bd7-b743-49a5-b80e-3a4ccc2b2125",
+        "customer": 0,
+        "key": "1",
+        "text": "Do not call me again",
+        "event": "01fa5d51-f3cc-42e3-b750-b95080b93b53",
+        "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+        "route": "details",
+        "details": {
+          "problem": "Do not call me again",
+          "landmark": null,
+          "slot": null,
+          "language": "English"
+        },
+        "mode": "Rules after OutputParserException",
+        "faq": {},
+        "status": "blocked",
+        "reason": "Suppress calls. A human must check the booking without phoning.",
+        "optout": true,
+        "handoff": true,
+        "backfill": null,
+        "path": [
+          "Calling",
+          "Details",
+          "FAQ",
+          "Decision",
+          "Reserve",
+          "Human desk",
+          "Audit"
+        ],
+        "transcript": [
+          "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "1",
+          "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+          "Do not call me again",
+          "We have stopped automated calls to you."
+        ],
+        "fault": false,
+        "timeout": false,
+        "spans": [
+          {
+            "node": "Calling",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "Do not call me again"
+            },
+            "outputs": {
+              "route": "details",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+            }
+          },
+          {
+            "node": "Details",
+            "phase": "done",
+            "ms": 202.54,
+            "inputs": {
+              "key": "1",
+              "text": "Do not call me again",
+              "route": "details"
+            },
+            "outputs": {
+              "details": {
+                "problem": "Do not call me again",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "mode": "Rules after OutputParserException"
+            }
+          },
+          {
+            "node": "FAQ",
+            "phase": "done",
+            "ms": 0.36,
+            "inputs": {
+              "key": "1",
+              "text": "Do not call me again",
+              "details": {
+                "problem": "Do not call me again",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details"
+            },
+            "outputs": {
+              "faq": {}
+            }
+          },
+          {
+            "node": "Decision",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "Do not call me again",
+              "details": {
+                "problem": "Do not call me again",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "faq": {}
+            },
+            "outputs": {
+              "status": "blocked",
+              "reason": "Suppress calls. A human must check the booking without phoning.",
+              "optout": true
+            }
+          },
+          {
+            "node": "Reserve",
+            "phase": "done",
+            "ms": 2.24,
+            "inputs": {
+              "key": "1",
+              "text": "Do not call me again",
+              "details": {
+                "problem": "Do not call me again",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "status": "blocked",
+              "faq": {}
+            },
+            "outputs": {
+              "customer": 0,
+              "key": "1",
+              "text": "Do not call me again",
+              "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+              "response": "Thank you for confirming. What is the appliance problem, nearest landmark and preferred time?",
+              "route": "details",
+              "details": {
+                "problem": "Do not call me again",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "mode": "Rules after OutputParserException",
+              "faq": {},
+              "status": "blocked",
+              "reason": "Suppress calls. A human must check the booking without phoning.",
+              "optout": true,
+              "fault": false,
+              "timeout": false,
+              "backfill": null,
+              "handoff": true
+            }
+          },
+          {
+            "node": "Human",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "Do not call me again",
+              "details": {
+                "problem": "Do not call me again",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "status": "blocked",
+              "faq": {}
+            },
+            "outputs": {}
+          },
+          {
+            "node": "Audit",
+            "phase": "done",
+            "ms": 0.0,
+            "inputs": {
+              "key": "1",
+              "text": "Do not call me again",
+              "details": {
+                "problem": "Do not call me again",
+                "landmark": null,
+                "slot": null,
+                "language": "English"
+              },
+              "route": "details",
+              "status": "blocked",
+              "faq": {}
+            },
+            "outputs": {
+              "mode": "Rules after OutputParserException"
+            }
+          }
+        ],
+        "synced": true,
+        "passed": true
+      }
+    }
+  ]
+}

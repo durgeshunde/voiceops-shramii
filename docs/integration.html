@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><title>VoiceOps | Integration design</title>
+<style>
+@page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0 auto;font:14px/1.48 -apple-system,Arial,sans-serif;color:#193638;max-width:794px;padding:48px 51px}header,footer,.line{display:flex;justify-content:space-between;gap:14px;align-items:center}header,footer,small{font:600 11px Menlo,monospace;color:#126950;letter-spacing:1px}h1{font-size:34px;margin:32px 0 6px;letter-spacing:-1.2px}h2{font-size:17px;letter-spacing:-.3px;margin:20px 0 7px}p{margin:4px 0 9px}.line{background:#123936;color:white;padding:20px;border-radius:12px;margin:22px 0 18px;font-size:13px}.line b{display:block;color:#b4f7d8;font-size:14px}code{font:12px Menlo,monospace;background:#edf4ef;color:#135946;padding:2px}table{width:100%;font-size:13px;border-collapse:collapse}td{vertical-align:top;padding:8px 6px;border-bottom:1px solid #d2ddd7}td:first-child{width:29%;font-weight:600}footer{border-top:1px solid #cdd9d4;padding-top:16px;margin-top:28px}.box{background:#edf6f0;padding:14px 18px;border-radius:10px;margin-top:18px}b{color:#114939}
+</style>
+<header>SHRAMII &nbsp; / &nbsp; VOICEOPS <span>PROPOSED INTEGRATION &nbsp; 01 / 01</span></header>
+<h1>Connect the booking platform</h1>
+<p>The existing platform owns the booking. VoiceOps proposes changes and waits for an accepted version before it confirms a new time to the customer.</p>
+<div class="line"><div><b>Booking API</b>Visits and consent</div>→<div><b>VoiceOps</b>Graph and policy</div>↔<div><b>Voice gateway</b>DTMF and speech</div>→<div><b>Dispatch desk</b>Exceptions</div></div>
+<h2>01 &nbsp; Synchronize tomorrow’s work</h2>
+<p>At 17:00 IST, fetch <code>GET /visits?date=YYYY-MM-DD</code>, technicians and the waiting list. Store each visit ID and version. Verify consent, quiet hours and the customer suppression list immediately before dialing. Give the provider an opaque call ID.</p>
+<h2>02 &nbsp; Exchange events</h2>
+<table>
+<tr><td>Outbound call</td><td><code>POST /calls</code> with an idempotency key per visit and attempt. Request a language, menu and callback URL. Redact contact data in logs.</td></tr>
+<tr><td>Incoming webhooks</td><td><code>POST /hooks/voice</code> carries event ID, call ID, timestamp, key or transcript. Verify signature and time window. Deduplicate, persist, acknowledge and enqueue. Reject stale transitions.</td></tr>
+<tr><td>Schedule change</td><td><code>POST /schedule/commit</code> with expected version, old slot, proposed slot and any refill. Commit atomically upstream. On conflict, reload availability and request consent for alternatives.</td></tr>
+<tr><td>Human handoff</td><td><code>POST /cases</code> includes reason, urgency and last event. Page the duty lead for a safety risk. Accept signed resolution events tied to an operator ID. Opt-outs bypass all phone queues.</td></tr>
+</table>
+<h2>03 &nbsp; Keep a recoverable record</h2>
+<p><b>PostgreSQL</b> stores customers, technicians, visits, waiting, schedule and response events. Use a unique (service day, technician, slot) key across the live fleet. Each isolated demo shift represents one day. Lock before moving or filling a visit.</p>
+<p><b>MongoDB</b> stores transcript, JSON, source ID and decision by event ID. Replay pending SQL events with idempotent upserts. Apply role restrictions, redaction and a retention policy to transcripts and traces.</p>
+<div class="box"><b>Failure handling</b> &nbsp; Retry transport errors with capped exponential backoff and jitter. Reconcile uncertain writes by event ID before retrying. Route exhausted jobs to a dead-letter queue with an alert. Keep the original hold on ambiguity. Never infer a price or release a slot on silence.</div>
+<footer>DURGESH UNDE <span>AI / ML INTERNSHIP &nbsp; · &nbsp; SYSTEM DESIGN</span></footer>
